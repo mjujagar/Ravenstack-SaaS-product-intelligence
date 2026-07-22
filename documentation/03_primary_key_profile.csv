@@ -1,0 +1,6 @@
+table_name,primary_key,missing_key_count,duplicate_key_count,unique_key_count,key_status
+accounts,account_id,0,0,500,PASS
+subscriptions,subscription_id,0,0,5000,PASS
+feature_usage,usage_id,0,42,24979,FAIL
+support_tickets,ticket_id,0,0,2000,PASS
+churn_events,churn_event_id,0,0,600,PASS

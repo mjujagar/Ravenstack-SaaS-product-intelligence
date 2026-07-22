@@ -1,0 +1,6 @@
+table_name,source_file,csv_row_count,inserted_row_count,sql_row_count,reconciliation_status
+raw.accounts,ravenstack_accounts.csv,500,500,500,PASS
+raw.subscriptions,ravenstack_subscriptions.csv,5000,5000,5000,PASS
+raw.feature_usage,ravenstack_feature_usage.csv,25000,25000,25000,PASS
+raw.support_tickets,ravenstack_support_tickets.csv,2000,2000,2000,PASS
+raw.churn_events,ravenstack_churn_events.csv,600,600,600,PASS

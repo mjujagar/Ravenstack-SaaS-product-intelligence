@@ -1,0 +1,13 @@
+table_name,source_file,csv_row_count,inserted_row_count,sql_row_count,reconciliation_status
+trusted.products,products.csv,3,3,3,PASS
+trusted.feature_catalog,feature_catalog.csv,40,40,40,PASS
+trusted.feature_usage,trusted_feature_usage_enriched.csv,5554,5554,5554,PASS
+trusted.account_product_entitlements,account_product_entitlements.csv,1363,1363,1363,PASS
+trusted.account_product_adoption,account_product_adoption.csv,1363,1363,1363,PASS
+trusted.account_expansion_candidates,account_expansion_candidates.csv,87,87,87,PASS
+trusted.crm_opportunities,crm_opportunities.csv,27,27,27,PASS
+trusted.account_churn_reconciliation,account_churn_reconciliation.csv,500,500,500,PASS
+observability.data_quality_exceptions,data_quality_exceptions.csv,19809,19809,19809,PASS
+observability.pipeline_sla_targets,pipeline_sla_targets.csv,6,6,6,PASS
+observability.pipeline_runs,pipeline_runs.csv,360,360,360,PASS
+observability.pipeline_incidents,pipeline_incidents.csv,63,63,63,PASS

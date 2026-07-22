@@ -1,0 +1,4 @@
+product_id,product_name,entitled_accounts,total_licensed_seats,product_mrr,accounts_with_usage,accounts_active_last_30_days,underutilised_accounts,total_usage_count,total_errors
+P001,PlanCore,459,8252,322749.45,426,227,148,19109,1051
+P002,ResourceFlow,452,10990,280910.73,415,222,177,18038,981
+P003,WorkSync,452,13746,200153.82,403,217,199,18444,919

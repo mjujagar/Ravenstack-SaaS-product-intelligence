@@ -1,0 +1,51 @@
+table_name,column_name,pandas_data_type,row_count,non_null_count,missing_count,missing_percentage,unique_value_count,sample_values
+accounts,account_id,str,500,500,0,0.0,500,A-2e4581 | A-43a9e3 | A-0a282f
+accounts,account_name,str,500,500,0,0.0,500,Company_0 | Company_1 | Company_2
+accounts,industry,str,500,500,0,0.0,5,EdTech | FinTech | DevTools
+accounts,country,str,500,500,0,0.0,7,US | IN | UK
+accounts,signup_date,str,500,500,0,0.0,370,2024-10-16 | 2023-08-17 | 2024-08-27
+accounts,referral_source,str,500,500,0,0.0,5,partner | other | organic
+accounts,plan_tier,str,500,500,0,0.0,3,Basic | Enterprise | Pro
+accounts,seats,int64,500,500,0,0.0,73,9 | 18 | 1
+accounts,is_trial,bool,500,500,0,0.0,2,False | True
+accounts,churn_flag,bool,500,500,0,0.0,2,False | True
+subscriptions,subscription_id,str,5000,5000,0,0.0,5000,S-8cec59 | S-0f6f44 | S-51c0d1
+subscriptions,account_id,str,5000,5000,0,0.0,500,A-3c1a3f | A-9b9fe9 | A-659280
+subscriptions,start_date,str,5000,5000,0,0.0,625,2023-12-23 | 2024-06-11 | 2024-11-25
+subscriptions,end_date,str,5000,486,4514,90.28,208,2024-04-12 | 2024-12-13 | 2024-08-03
+subscriptions,plan_tier,str,5000,5000,0,0.0,3,Enterprise | Pro | Basic
+subscriptions,seats,int64,5000,5000,0,0.0,123,14 | 17 | 62
+subscriptions,mrr_amount,int64,5000,5000,0,0.0,306,2786 | 833 | 0
+subscriptions,arr_amount,int64,5000,5000,0,0.0,306,33432 | 9996 | 0
+subscriptions,is_trial,bool,5000,5000,0,0.0,2,False | True
+subscriptions,upgrade_flag,bool,5000,5000,0,0.0,2,False | True
+subscriptions,downgrade_flag,bool,5000,5000,0,0.0,2,False | True
+subscriptions,churn_flag,bool,5000,5000,0,0.0,2,True | False
+subscriptions,billing_frequency,str,5000,5000,0,0.0,2,monthly | annual
+subscriptions,auto_renew_flag,bool,5000,5000,0,0.0,2,True | False
+feature_usage,usage_id,str,25000,25000,0,0.0,24979,U-1c6c24 | U-f07cb8 | U-096807
+feature_usage,subscription_id,str,25000,25000,0,0.0,4967,S-0fcf7d | S-c25263 | S-f29e7f
+feature_usage,usage_date,str,25000,25000,0,0.0,731,2023-07-27 | 2023-08-07 | 2023-12-07
+feature_usage,feature_name,str,25000,25000,0,0.0,40,feature_20 | feature_5 | feature_3
+feature_usage,usage_count,int64,25000,25000,0,0.0,27,9 | 5 | 12
+feature_usage,usage_duration_secs,int64,25000,25000,0,0.0,4168,5004 | 369 | 1458
+feature_usage,error_count,int64,25000,25000,0,0.0,9,0 | 2 | 1
+feature_usage,is_beta_feature,bool,25000,25000,0,0.0,2,False | True
+support_tickets,ticket_id,str,2000,2000,0,0.0,2000,T-0024de | T-4d04b9 | T-d5e12f
+support_tickets,account_id,str,2000,2000,0,0.0,492,A-712f1c | A-e43bf7 | A-0f3e88
+support_tickets,submitted_at,str,2000,2000,0,0.0,671,2023-07-27 | 2024-07-08 | 2024-10-17
+support_tickets,closed_at,str,2000,2000,0,0.0,1893,2023-07-28 03:00:00 | 2024-07-09 03:00:00 | 2024-10-17 19:00:00
+support_tickets,resolution_time_hours,float64,2000,2000,0,0.0,72,27.0 | 19.0 | 47.0
+support_tickets,priority,str,2000,2000,0,0.0,4,high | urgent | medium
+support_tickets,first_response_time_minutes,int64,2000,2000,0,0.0,180,74 | 144 | 93
+support_tickets,satisfaction_score,float64,2000,1175,825,41.25,3,4.0 | 5.0 | 3.0
+support_tickets,escalation_flag,bool,2000,2000,0,0.0,2,False | True
+churn_events,churn_event_id,str,600,600,0,0.0,600,C-816288 | C-5a81e7 | C-a174be
+churn_events,account_id,str,600,600,0,0.0,352,A-c37cab | A-37f969 | A-b07346
+churn_events,churn_date,str,600,600,0,0.0,311,2024-10-27 | 2024-06-25 | 2024-11-12
+churn_events,reason_code,str,600,600,0,0.0,6,pricing | support | budget
+churn_events,refund_amount_usd,float64,600,600,0,0.0,142,4.03 | 96.45 | 0.0
+churn_events,preceding_upgrade_flag,bool,600,600,0,0.0,2,False | True
+churn_events,preceding_downgrade_flag,bool,600,600,0,0.0,2,False | True
+churn_events,is_reactivation,bool,600,600,0,0.0,2,False | True
+churn_events,feedback_text,str,600,452,148,24.67,3,switched to competitor | missing features | too expensive

@@ -1,0 +1,1364 @@
+account_id,product_id,product_name,product_category,entitlement_start_date,licensed_seats,product_mrr,entitlement_status,entitlement_basis,synthetic_enrichment_flag
+A-2e4581,P001,PlanCore,Strategic Portfolio Planning,2024-10-31,26,334.4,Active,Observed usage plus synthetic entitlement,True
+A-2e4581,P002,ResourceFlow,Resource and Capacity Management,2024-10-16,35,292.6,Active,Observed usage plus synthetic entitlement,True
+A-2e4581,P003,WorkSync,Collaborative Work Management,2024-10-19,44,209.0,Active,Observed usage plus synthetic entitlement,True
+A-43a9e3,P001,PlanCore,Strategic Portfolio Planning,2024-01-04,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-43a9e3,P002,ResourceFlow,Resource and Capacity Management,2023-11-20,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-43a9e3,P003,WorkSync,Collaborative Work Management,2024-03-03,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0a282f,P001,PlanCore,Strategic Portfolio Planning,2024-12-10,1,39.2,Active,Observed usage plus synthetic entitlement,True
+A-0a282f,P002,ResourceFlow,Resource and Capacity Management,2024-10-23,2,34.3,Active,Observed usage plus synthetic entitlement,True
+A-0a282f,P003,WorkSync,Collaborative Work Management,2024-10-29,2,24.5,Active,Observed usage plus synthetic entitlement,True
+A-1f0ac7,P001,PlanCore,Strategic Portfolio Planning,2024-06-04,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f0ac7,P002,ResourceFlow,Resource and Capacity Management,2024-06-15,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f0ac7,P003,WorkSync,Collaborative Work Management,2024-04-07,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ce550d,P001,PlanCore,Strategic Portfolio Planning,2024-10-27,65,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ce550d,P002,ResourceFlow,Resource and Capacity Management,2024-10-27,87,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ce550d,P003,WorkSync,Collaborative Work Management,2024-10-27,109,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1b9609,P001,PlanCore,Strategic Portfolio Planning,2024-01-27,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-1b9609,P002,ResourceFlow,Resource and Capacity Management,2023-12-20,20,0.0,Active,Observed usage plus synthetic entitlement,True
+A-1b9609,P003,WorkSync,Collaborative Work Management,2024-02-09,25,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a0ca4e,P001,PlanCore,Strategic Portfolio Planning,2024-04-28,16,2069.6,Active,Observed usage plus synthetic entitlement,True
+A-a0ca4e,P002,ResourceFlow,Resource and Capacity Management,2024-03-08,21,1810.9,Active,Observed usage plus synthetic entitlement,True
+A-a0ca4e,P003,WorkSync,Collaborative Work Management,2024-07-02,26,1293.5,Active,Observed usage plus synthetic entitlement,True
+A-e5d6ab,P001,PlanCore,Strategic Portfolio Planning,2023-06-14,19,627.2,Active,Observed usage plus synthetic entitlement,True
+A-e5d6ab,P002,ResourceFlow,Resource and Capacity Management,2023-07-03,26,548.8,Active,Observed usage plus synthetic entitlement,True
+A-e5d6ab,P003,WorkSync,Collaborative Work Management,2023-08-15,32,392.0,Active,Observed usage plus synthetic entitlement,True
+A-7dacce,P001,PlanCore,Strategic Portfolio Planning,2024-09-10,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7dacce,P002,ResourceFlow,Resource and Capacity Management,2024-09-10,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7dacce,P003,WorkSync,Collaborative Work Management,2024-09-10,12,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-10b8da,P001,PlanCore,Strategic Portfolio Planning,2023-06-02,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-10b8da,P002,ResourceFlow,Resource and Capacity Management,2024-03-28,27,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-10b8da,P003,WorkSync,Collaborative Work Management,2023-06-21,34,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-592832,P001,PlanCore,Strategic Portfolio Planning,2024-11-13,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-592832,P002,ResourceFlow,Resource and Capacity Management,2024-09-25,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-592832,P003,WorkSync,Collaborative Work Management,2024-12-13,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d40bf7,P002,ResourceFlow,Resource and Capacity Management,2024-11-08,47,1121.0,Active,Observed usage plus synthetic entitlement,True
+A-6c093d,P001,PlanCore,Strategic Portfolio Planning,2023-12-01,4,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-6c093d,P002,ResourceFlow,Resource and Capacity Management,2023-08-26,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-6c093d,P003,WorkSync,Collaborative Work Management,2023-08-17,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-462d45,P001,PlanCore,Strategic Portfolio Planning,2024-01-15,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-462d45,P002,ResourceFlow,Resource and Capacity Management,2024-03-23,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-462d45,P003,WorkSync,Collaborative Work Management,2024-03-10,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-956988,P001,PlanCore,Strategic Portfolio Planning,2024-11-30,19,2547.2,Active,Observed usage plus synthetic entitlement,True
+A-956988,P002,ResourceFlow,Resource and Capacity Management,2024-12-11,26,2228.8,Active,Synthetic entitlement,True
+A-956988,P003,WorkSync,Collaborative Work Management,2024-12-02,32,1592.0,Active,Synthetic entitlement,True
+A-ac14bb,P001,PlanCore,Strategic Portfolio Planning,2023-11-19,17,212.8,Active,Observed usage plus synthetic entitlement,True
+A-ac14bb,P002,ResourceFlow,Resource and Capacity Management,2023-11-03,22,186.2,Active,Observed usage plus synthetic entitlement,True
+A-ac14bb,P003,WorkSync,Collaborative Work Management,2023-12-06,28,133.0,Active,Observed usage plus synthetic entitlement,True
+A-463db0,P002,ResourceFlow,Resource and Capacity Management,2024-12-26,12,428.75,Active,Synthetic entitlement,True
+A-463db0,P003,WorkSync,Collaborative Work Management,2024-12-05,15,306.25,Active,Observed usage plus synthetic entitlement,True
+A-ce66f8,P001,PlanCore,Strategic Portfolio Planning,2024-01-24,17,568.4,Active,Observed usage plus synthetic entitlement,True
+A-ce66f8,P002,ResourceFlow,Resource and Capacity Management,2024-04-16,23,497.35,Active,Observed usage plus synthetic entitlement,True
+A-ce66f8,P003,WorkSync,Collaborative Work Management,2023-10-15,29,355.25,Active,Observed usage plus synthetic entitlement,True
+A-c4ea60,P001,PlanCore,Strategic Portfolio Planning,2023-06-17,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-c4ea60,P002,ResourceFlow,Resource and Capacity Management,2023-07-03,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-c4ea60,P003,WorkSync,Collaborative Work Management,2023-03-17,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-832ec2,P001,PlanCore,Strategic Portfolio Planning,2024-02-22,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-832ec2,P002,ResourceFlow,Resource and Capacity Management,2023-12-27,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-832ec2,P003,WorkSync,Collaborative Work Management,2024-02-19,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-684255,P001,PlanCore,Strategic Portfolio Planning,2024-08-16,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-684255,P002,ResourceFlow,Resource and Capacity Management,2024-09-06,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-684255,P003,WorkSync,Collaborative Work Management,2024-07-14,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c42f1f,P003,WorkSync,Collaborative Work Management,2024-09-30,8,152.0,Active,Synthetic entitlement,True
+A-4e44e8,P001,PlanCore,Strategic Portfolio Planning,2024-10-05,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4e44e8,P002,ResourceFlow,Resource and Capacity Management,2024-08-20,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4e44e8,P003,WorkSync,Collaborative Work Management,2024-10-08,17,0.0,Churned,Synthetic entitlement,True
+A-30b4ca,P001,PlanCore,Strategic Portfolio Planning,2024-07-06,52,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-30b4ca,P002,ResourceFlow,Resource and Capacity Management,2024-06-12,69,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-30b4ca,P003,WorkSync,Collaborative Work Management,2024-05-22,86,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9f2731,P001,PlanCore,Strategic Portfolio Planning,2024-12-08,3,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9f2731,P002,ResourceFlow,Resource and Capacity Management,2024-10-04,4,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9f2731,P003,WorkSync,Collaborative Work Management,2024-11-01,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-32fb14,P001,PlanCore,Strategic Portfolio Planning,2023-10-16,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-32fb14,P002,ResourceFlow,Resource and Capacity Management,2023-09-03,21,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-32fb14,P003,WorkSync,Collaborative Work Management,2023-09-12,26,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-00cac8,P001,PlanCore,Strategic Portfolio Planning,2024-02-26,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-00cac8,P002,ResourceFlow,Resource and Capacity Management,2023-10-29,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-00cac8,P003,WorkSync,Collaborative Work Management,2024-03-20,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-35083d,P001,PlanCore,Strategic Portfolio Planning,2023-12-23,29,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-35083d,P002,ResourceFlow,Resource and Capacity Management,2023-11-25,39,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-35083d,P003,WorkSync,Collaborative Work Management,2023-09-27,49,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-eb7fac,P001,PlanCore,Strategic Portfolio Planning,2024-05-08,16,304.0,Active,Observed usage plus synthetic entitlement,True
+A-eb7fac,P003,WorkSync,Collaborative Work Management,2024-08-30,26,190.0,Active,Observed usage plus synthetic entitlement,True
+A-b20d99,P001,PlanCore,Strategic Portfolio Planning,2024-01-19,12,1592.0,Active,Synthetic entitlement,True
+A-b20d99,P002,ResourceFlow,Resource and Capacity Management,2024-06-25,16,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-b20d99,P003,WorkSync,Collaborative Work Management,2024-07-27,20,995.0,Active,Synthetic entitlement,True
+A-396e5f,P001,PlanCore,Strategic Portfolio Planning,2024-11-18,20,666.4,Active,Observed usage plus synthetic entitlement,True
+A-396e5f,P002,ResourceFlow,Resource and Capacity Management,2024-10-02,27,583.1,Active,Observed usage plus synthetic entitlement,True
+A-396e5f,P003,WorkSync,Collaborative Work Management,2024-10-02,34,416.5,Active,Observed usage plus synthetic entitlement,True
+A-45ce7a,P001,PlanCore,Strategic Portfolio Planning,2024-03-10,10,1273.6,Active,Observed usage plus synthetic entitlement,True
+A-45ce7a,P002,ResourceFlow,Resource and Capacity Management,2024-04-30,13,1114.4,Active,Observed usage plus synthetic entitlement,True
+A-45ce7a,P003,WorkSync,Collaborative Work Management,2023-08-07,16,796.0,Active,Observed usage plus synthetic entitlement,True
+A-08e34e,P001,PlanCore,Strategic Portfolio Planning,2024-10-07,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-08e34e,P002,ResourceFlow,Resource and Capacity Management,2024-06-27,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-08e34e,P003,WorkSync,Collaborative Work Management,2024-07-05,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-8145a0,P001,PlanCore,Strategic Portfolio Planning,2023-12-16,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8145a0,P002,ResourceFlow,Resource and Capacity Management,2024-01-31,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8145a0,P003,WorkSync,Collaborative Work Management,2023-09-01,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bad8c1,P001,PlanCore,Strategic Portfolio Planning,2023-12-21,22,725.2,Active,Observed usage plus synthetic entitlement,True
+A-bad8c1,P002,ResourceFlow,Resource and Capacity Management,2024-02-24,30,634.55,Active,Observed usage plus synthetic entitlement,True
+A-bad8c1,P003,WorkSync,Collaborative Work Management,2023-05-02,37,453.25,Active,Observed usage plus synthetic entitlement,True
+A-44dc83,P001,PlanCore,Strategic Portfolio Planning,2024-05-24,8,0.0,Active,Observed usage plus synthetic entitlement,True
+A-44dc83,P002,ResourceFlow,Resource and Capacity Management,2024-11-10,10,0.0,Active,Synthetic entitlement,True
+A-44dc83,P003,WorkSync,Collaborative Work Management,2024-05-13,13,0.0,Active,Observed usage plus synthetic entitlement,True
+A-f446b6,P001,PlanCore,Strategic Portfolio Planning,2024-02-05,3,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f446b6,P002,ResourceFlow,Resource and Capacity Management,2023-08-09,4,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f446b6,P003,WorkSync,Collaborative Work Management,2023-11-18,5,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-a45270,P001,PlanCore,Strategic Portfolio Planning,2024-11-08,40,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a45270,P003,WorkSync,Collaborative Work Management,2024-07-24,66,0.0,Active,Observed usage plus synthetic entitlement,True
+A-854864,P001,PlanCore,Strategic Portfolio Planning,2024-12-07,12,522.67,Active,Synthetic entitlement,True
+A-854864,P002,ResourceFlow,Resource and Capacity Management,2024-12-10,16,457.33,Active,Synthetic entitlement,True
+A-1b7577,P001,PlanCore,Strategic Portfolio Planning,2024-11-20,25,1071.47,Active,Observed usage plus synthetic entitlement,True
+A-1b7577,P002,ResourceFlow,Resource and Capacity Management,2024-11-25,33,937.53,Active,Synthetic entitlement,True
+A-05f0e5,P001,PlanCore,Strategic Portfolio Planning,2023-07-20,35,1136.8,Active,Observed usage plus synthetic entitlement,True
+A-05f0e5,P002,ResourceFlow,Resource and Capacity Management,2024-05-22,46,994.7,Active,Observed usage plus synthetic entitlement,True
+A-05f0e5,P003,WorkSync,Collaborative Work Management,2023-10-03,58,710.5,Active,Observed usage plus synthetic entitlement,True
+A-9077b0,P002,ResourceFlow,Resource and Capacity Management,2024-10-15,50,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9077b0,P003,WorkSync,Collaborative Work Management,2024-09-04,63,0.0,Active,Synthetic entitlement,True
+A-7f8241,P001,PlanCore,Strategic Portfolio Planning,2023-09-05,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7f8241,P002,ResourceFlow,Resource and Capacity Management,2023-03-17,27,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7f8241,P003,WorkSync,Collaborative Work Management,2023-06-03,34,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-2bc93d,P001,PlanCore,Strategic Portfolio Planning,2024-01-12,21,686.0,Active,Observed usage plus synthetic entitlement,True
+A-2bc93d,P002,ResourceFlow,Resource and Capacity Management,2023-11-29,28,600.25,Active,Observed usage plus synthetic entitlement,True
+A-2bc93d,P003,WorkSync,Collaborative Work Management,2023-12-01,35,428.75,Active,Observed usage plus synthetic entitlement,True
+A-f3ff05,P001,PlanCore,Strategic Portfolio Planning,2024-08-08,18,228.0,Active,Observed usage plus synthetic entitlement,True
+A-f3ff05,P002,ResourceFlow,Resource and Capacity Management,2024-08-04,24,199.5,Active,Observed usage plus synthetic entitlement,True
+A-f3ff05,P003,WorkSync,Collaborative Work Management,2024-09-14,30,142.5,Active,Observed usage plus synthetic entitlement,True
+A-2d4502,P001,PlanCore,Strategic Portfolio Planning,2024-09-25,20,2706.4,Active,Observed usage plus synthetic entitlement,True
+A-2d4502,P002,ResourceFlow,Resource and Capacity Management,2024-08-18,27,2368.1,Active,Observed usage plus synthetic entitlement,True
+A-2d4502,P003,WorkSync,Collaborative Work Management,2024-08-29,34,1691.5,Active,Observed usage plus synthetic entitlement,True
+A-6a4e2d,P001,PlanCore,Strategic Portfolio Planning,2023-05-14,8,274.4,Active,Observed usage plus synthetic entitlement,True
+A-6a4e2d,P002,ResourceFlow,Resource and Capacity Management,2023-11-10,11,240.1,Active,Observed usage plus synthetic entitlement,True
+A-6a4e2d,P003,WorkSync,Collaborative Work Management,2023-10-16,14,171.5,Active,Observed usage plus synthetic entitlement,True
+A-eb7c38,P001,PlanCore,Strategic Portfolio Planning,2024-04-06,20,250.8,Active,Observed usage plus synthetic entitlement,True
+A-eb7c38,P002,ResourceFlow,Resource and Capacity Management,2024-05-12,26,219.45,Active,Observed usage plus synthetic entitlement,True
+A-eb7c38,P003,WorkSync,Collaborative Work Management,2024-02-25,33,156.75,Active,Observed usage plus synthetic entitlement,True
+A-c37601,P002,ResourceFlow,Resource and Capacity Management,2024-10-31,43,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3b5cd1,P001,PlanCore,Strategic Portfolio Planning,2024-05-23,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3b5cd1,P002,ResourceFlow,Resource and Capacity Management,2023-11-26,26,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3b5cd1,P003,WorkSync,Collaborative Work Management,2023-10-09,32,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b2225d,P001,PlanCore,Strategic Portfolio Planning,2024-09-05,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b2225d,P002,ResourceFlow,Resource and Capacity Management,2024-06-01,38,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b2225d,P003,WorkSync,Collaborative Work Management,2024-10-02,47,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-94f8c9,P001,PlanCore,Strategic Portfolio Planning,2024-03-29,8,1034.8,Active,Observed usage plus synthetic entitlement,True
+A-94f8c9,P002,ResourceFlow,Resource and Capacity Management,2024-09-14,10,905.45,Active,Observed usage plus synthetic entitlement,True
+A-94f8c9,P003,WorkSync,Collaborative Work Management,2024-05-05,13,646.75,Active,Observed usage plus synthetic entitlement,True
+A-02fac6,P001,PlanCore,Strategic Portfolio Planning,2024-01-08,13,431.2,Active,Observed usage plus synthetic entitlement,True
+A-02fac6,P002,ResourceFlow,Resource and Capacity Management,2024-01-06,18,377.3,Active,Observed usage plus synthetic entitlement,True
+A-02fac6,P003,WorkSync,Collaborative Work Management,2023-10-05,22,269.5,Active,Observed usage plus synthetic entitlement,True
+A-c1dfe1,P001,PlanCore,Strategic Portfolio Planning,2023-10-15,16,197.6,Active,Observed usage plus synthetic entitlement,True
+A-c1dfe1,P002,ResourceFlow,Resource and Capacity Management,2023-12-25,21,172.9,Active,Observed usage plus synthetic entitlement,True
+A-c1dfe1,P003,WorkSync,Collaborative Work Management,2024-02-10,26,123.5,Active,Observed usage plus synthetic entitlement,True
+A-32728c,P001,PlanCore,Strategic Portfolio Planning,2023-05-09,25,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-32728c,P002,ResourceFlow,Resource and Capacity Management,2023-07-16,34,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-32728c,P003,WorkSync,Collaborative Work Management,2023-11-02,42,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4c38bc,P001,PlanCore,Strategic Portfolio Planning,2024-05-02,22,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4c38bc,P002,ResourceFlow,Resource and Capacity Management,2024-06-05,29,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4c38bc,P003,WorkSync,Collaborative Work Management,2024-06-24,36,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1b707d,P001,PlanCore,Strategic Portfolio Planning,2023-12-20,1,0.0,Active,Observed usage plus synthetic entitlement,True
+A-1b707d,P002,ResourceFlow,Resource and Capacity Management,2023-11-07,2,0.0,Active,Observed usage plus synthetic entitlement,True
+A-6f8ad2,P001,PlanCore,Strategic Portfolio Planning,2024-07-29,25,311.6,Active,Observed usage plus synthetic entitlement,True
+A-6f8ad2,P002,ResourceFlow,Resource and Capacity Management,2024-09-22,33,272.65,Active,Observed usage plus synthetic entitlement,True
+A-6f8ad2,P003,WorkSync,Collaborative Work Management,2024-07-19,41,194.75,Active,Observed usage plus synthetic entitlement,True
+A-4d1e75,P001,PlanCore,Strategic Portfolio Planning,2024-08-23,28,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4d1e75,P002,ResourceFlow,Resource and Capacity Management,2024-11-01,38,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4d1e75,P003,WorkSync,Collaborative Work Management,2024-08-21,47,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9ee962,P001,PlanCore,Strategic Portfolio Planning,2023-06-26,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9ee962,P002,ResourceFlow,Resource and Capacity Management,2023-06-28,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9ee962,P003,WorkSync,Collaborative Work Management,2024-01-10,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-378b99,P001,PlanCore,Strategic Portfolio Planning,2024-09-30,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-378b99,P002,ResourceFlow,Resource and Capacity Management,2024-09-07,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-378b99,P003,WorkSync,Collaborative Work Management,2024-10-06,16,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-94d3da,P001,PlanCore,Strategic Portfolio Planning,2024-02-07,25,311.6,Active,Observed usage plus synthetic entitlement,True
+A-94d3da,P002,ResourceFlow,Resource and Capacity Management,2023-06-02,33,272.65,Active,Observed usage plus synthetic entitlement,True
+A-94d3da,P003,WorkSync,Collaborative Work Management,2024-02-02,41,194.75,Active,Observed usage plus synthetic entitlement,True
+A-e351e1,P003,WorkSync,Collaborative Work Management,2024-10-16,33,627.0,Active,Observed usage plus synthetic entitlement,True
+A-9badbd,P001,PlanCore,Strategic Portfolio Planning,2024-11-20,35,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9badbd,P002,ResourceFlow,Resource and Capacity Management,2024-06-21,47,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9badbd,P003,WorkSync,Collaborative Work Management,2024-06-19,59,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7e0a10,P001,PlanCore,Strategic Portfolio Planning,2024-07-16,42,5572.0,Active,Observed usage plus synthetic entitlement,True
+A-7e0a10,P002,ResourceFlow,Resource and Capacity Management,2024-06-14,56,4875.5,Active,Observed usage plus synthetic entitlement,True
+A-7e0a10,P003,WorkSync,Collaborative Work Management,2024-01-23,70,3482.5,Active,Observed usage plus synthetic entitlement,True
+A-118d55,P001,PlanCore,Strategic Portfolio Planning,2024-12-08,17,2308.4,Active,Observed usage plus synthetic entitlement,True
+A-118d55,P002,ResourceFlow,Resource and Capacity Management,2024-12-29,23,2019.85,Active,Synthetic entitlement,True
+A-118d55,P003,WorkSync,Collaborative Work Management,2024-10-28,29,1442.75,Active,Synthetic entitlement,True
+A-526d93,P001,PlanCore,Strategic Portfolio Planning,2024-06-13,26,3422.8,Active,Observed usage plus synthetic entitlement,True
+A-526d93,P002,ResourceFlow,Resource and Capacity Management,2024-07-31,34,2994.95,Active,Observed usage plus synthetic entitlement,True
+A-526d93,P003,WorkSync,Collaborative Work Management,2024-04-21,43,2139.25,Active,Observed usage plus synthetic entitlement,True
+A-f92792,P001,PlanCore,Strategic Portfolio Planning,2024-08-26,11,144.4,Active,Observed usage plus synthetic entitlement,True
+A-f92792,P002,ResourceFlow,Resource and Capacity Management,2024-07-11,15,126.35,Active,Observed usage plus synthetic entitlement,True
+A-f92792,P003,WorkSync,Collaborative Work Management,2024-10-13,19,90.25,Active,Observed usage plus synthetic entitlement,True
+A-84ebe4,P001,PlanCore,Strategic Portfolio Planning,2023-12-29,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-84ebe4,P002,ResourceFlow,Resource and Capacity Management,2023-09-02,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-84ebe4,P003,WorkSync,Collaborative Work Management,2023-06-20,36,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5b4ebb,P001,PlanCore,Strategic Portfolio Planning,2024-07-27,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5b4ebb,P002,ResourceFlow,Resource and Capacity Management,2024-10-11,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5b4ebb,P003,WorkSync,Collaborative Work Management,2024-08-16,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-2922b6,P001,PlanCore,Strategic Portfolio Planning,2024-12-18,12,603.08,Active,Synthetic entitlement,True
+A-2922b6,P003,WorkSync,Collaborative Work Management,2024-12-21,20,376.92,Active,Synthetic entitlement,True
+A-9b9fe9,P001,PlanCore,Strategic Portfolio Planning,2024-05-23,30,3980.0,Active,Observed usage plus synthetic entitlement,True
+A-9b9fe9,P002,ResourceFlow,Resource and Capacity Management,2024-05-25,40,3482.5,Active,Observed usage plus synthetic entitlement,True
+A-9b9fe9,P003,WorkSync,Collaborative Work Management,2023-11-26,50,2487.5,Active,Observed usage plus synthetic entitlement,True
+A-a8b49c,P001,PlanCore,Strategic Portfolio Planning,2024-05-09,4,137.2,Active,Observed usage plus synthetic entitlement,True
+A-a8b49c,P002,ResourceFlow,Resource and Capacity Management,2024-03-16,6,120.05,Active,Observed usage plus synthetic entitlement,True
+A-a8b49c,P003,WorkSync,Collaborative Work Management,2024-03-10,7,85.75,Active,Observed usage plus synthetic entitlement,True
+A-9174e0,P001,PlanCore,Strategic Portfolio Planning,2024-12-09,22,2945.2,Active,Synthetic entitlement,True
+A-9174e0,P002,ResourceFlow,Resource and Capacity Management,2024-12-24,30,2577.05,Active,Synthetic entitlement,True
+A-9174e0,P003,WorkSync,Collaborative Work Management,2024-12-12,37,1840.75,Active,Synthetic entitlement,True
+A-a1bbb6,P001,PlanCore,Strategic Portfolio Planning,2023-11-14,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a1bbb6,P002,ResourceFlow,Resource and Capacity Management,2023-05-03,12,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a1bbb6,P003,WorkSync,Collaborative Work Management,2023-05-15,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c45b23,P001,PlanCore,Strategic Portfolio Planning,2024-02-07,16,2069.6,Active,Observed usage plus synthetic entitlement,True
+A-c45b23,P002,ResourceFlow,Resource and Capacity Management,2024-02-08,21,1810.9,Active,Observed usage plus synthetic entitlement,True
+A-c45b23,P003,WorkSync,Collaborative Work Management,2024-02-19,26,1293.5,Active,Observed usage plus synthetic entitlement,True
+A-02cd81,P001,PlanCore,Strategic Portfolio Planning,2024-05-16,26,862.4,Active,Observed usage plus synthetic entitlement,True
+A-02cd81,P002,ResourceFlow,Resource and Capacity Management,2024-03-28,35,754.6,Active,Observed usage plus synthetic entitlement,True
+A-02cd81,P003,WorkSync,Collaborative Work Management,2024-08-02,44,539.0,Active,Observed usage plus synthetic entitlement,True
+A-ee42db,P001,PlanCore,Strategic Portfolio Planning,2023-05-30,18,228.0,Active,Observed usage plus synthetic entitlement,True
+A-ee42db,P002,ResourceFlow,Resource and Capacity Management,2023-10-16,24,199.5,Active,Observed usage plus synthetic entitlement,True
+A-ee42db,P003,WorkSync,Collaborative Work Management,2023-08-23,30,142.5,Active,Observed usage plus synthetic entitlement,True
+A-432483,P001,PlanCore,Strategic Portfolio Planning,2023-11-30,19,607.6,Active,Observed usage plus synthetic entitlement,True
+A-432483,P002,ResourceFlow,Resource and Capacity Management,2024-01-05,25,531.65,Active,Observed usage plus synthetic entitlement,True
+A-432483,P003,WorkSync,Collaborative Work Management,2024-01-21,31,379.75,Active,Observed usage plus synthetic entitlement,True
+A-9208f0,P001,PlanCore,Strategic Portfolio Planning,2023-05-11,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9208f0,P002,ResourceFlow,Resource and Capacity Management,2023-10-16,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9208f0,P003,WorkSync,Collaborative Work Management,2023-09-08,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-98a59a,P001,PlanCore,Strategic Portfolio Planning,2024-01-10,34,1097.6,Active,Observed usage plus synthetic entitlement,True
+A-98a59a,P002,ResourceFlow,Resource and Capacity Management,2024-01-05,45,960.4,Active,Observed usage plus synthetic entitlement,True
+A-98a59a,P003,WorkSync,Collaborative Work Management,2023-10-25,56,686.0,Active,Observed usage plus synthetic entitlement,True
+A-fe79a5,P001,PlanCore,Strategic Portfolio Planning,2024-03-11,5,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-fe79a5,P002,ResourceFlow,Resource and Capacity Management,2024-06-25,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-fe79a5,P003,WorkSync,Collaborative Work Management,2024-05-31,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-726cfa,P001,PlanCore,Strategic Portfolio Planning,2023-08-02,23,3024.8,Active,Observed usage plus synthetic entitlement,True
+A-726cfa,P002,ResourceFlow,Resource and Capacity Management,2023-12-03,30,2646.7,Active,Observed usage plus synthetic entitlement,True
+A-726cfa,P003,WorkSync,Collaborative Work Management,2023-08-10,38,1890.5,Active,Observed usage plus synthetic entitlement,True
+A-c43359,P001,PlanCore,Strategic Portfolio Planning,2024-12-04,23,444.31,Active,Observed usage plus synthetic entitlement,True
+A-c43359,P003,WorkSync,Collaborative Work Management,2024-11-16,38,277.69,Active,Observed usage plus synthetic entitlement,True
+A-271f46,P001,PlanCore,Strategic Portfolio Planning,2023-12-06,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-271f46,P002,ResourceFlow,Resource and Capacity Management,2023-12-20,37,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-271f46,P003,WorkSync,Collaborative Work Management,2023-10-03,46,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-157070,P001,PlanCore,Strategic Portfolio Planning,2024-07-11,23,288.8,Active,Observed usage plus synthetic entitlement,True
+A-157070,P002,ResourceFlow,Resource and Capacity Management,2024-04-12,30,252.7,Active,Observed usage plus synthetic entitlement,True
+A-157070,P003,WorkSync,Collaborative Work Management,2024-04-11,38,180.5,Active,Observed usage plus synthetic entitlement,True
+A-40a557,P001,PlanCore,Strategic Portfolio Planning,2024-04-26,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-40a557,P002,ResourceFlow,Resource and Capacity Management,2024-03-05,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-40a557,P003,WorkSync,Collaborative Work Management,2024-03-28,16,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-66224b,P003,WorkSync,Collaborative Work Management,2024-11-30,92,0.0,Trial,Synthetic entitlement,True
+A-91e948,P001,PlanCore,Strategic Portfolio Planning,2023-12-02,25,3263.6,Active,Observed usage plus synthetic entitlement,True
+A-91e948,P002,ResourceFlow,Resource and Capacity Management,2023-11-04,33,2855.65,Active,Observed usage plus synthetic entitlement,True
+A-91e948,P003,WorkSync,Collaborative Work Management,2024-03-20,41,2039.75,Active,Observed usage plus synthetic entitlement,True
+A-104f1a,P001,PlanCore,Strategic Portfolio Planning,2024-09-13,20,344.53,Active,Observed usage plus synthetic entitlement,True
+A-104f1a,P002,ResourceFlow,Resource and Capacity Management,2024-10-16,27,301.47,Active,Observed usage plus synthetic entitlement,True
+A-7988d1,P001,PlanCore,Strategic Portfolio Planning,2024-05-13,20,0.0,Active,Observed usage plus synthetic entitlement,True
+A-7988d1,P002,ResourceFlow,Resource and Capacity Management,2024-08-14,26,0.0,Active,Observed usage plus synthetic entitlement,True
+A-7988d1,P003,WorkSync,Collaborative Work Management,2024-01-24,33,0.0,Active,Observed usage plus synthetic entitlement,True
+A-faa28c,P001,PlanCore,Strategic Portfolio Planning,2024-02-27,29,940.8,Active,Observed usage plus synthetic entitlement,True
+A-faa28c,P002,ResourceFlow,Resource and Capacity Management,2024-07-11,38,823.2,Active,Observed usage plus synthetic entitlement,True
+A-faa28c,P003,WorkSync,Collaborative Work Management,2024-02-02,48,588.0,Active,Observed usage plus synthetic entitlement,True
+A-f25509,P001,PlanCore,Strategic Portfolio Planning,2024-11-11,34,433.2,Active,Observed usage plus synthetic entitlement,True
+A-f25509,P002,ResourceFlow,Resource and Capacity Management,2024-12-04,46,379.05,Active,Observed usage plus synthetic entitlement,True
+A-f25509,P003,WorkSync,Collaborative Work Management,2024-08-06,57,270.75,Active,Observed usage plus synthetic entitlement,True
+A-3a7284,P001,PlanCore,Strategic Portfolio Planning,2024-11-17,19,810.13,Active,Observed usage plus synthetic entitlement,True
+A-3a7284,P002,ResourceFlow,Resource and Capacity Management,2024-12-17,25,708.87,Active,Synthetic entitlement,True
+A-3a5ad8,P001,PlanCore,Strategic Portfolio Planning,2023-12-28,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3a5ad8,P002,ResourceFlow,Resource and Capacity Management,2024-07-22,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3a5ad8,P003,WorkSync,Collaborative Work Management,2023-12-08,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-65a46c,P001,PlanCore,Strategic Portfolio Planning,2024-07-15,21,686.0,Active,Observed usage plus synthetic entitlement,True
+A-65a46c,P002,ResourceFlow,Resource and Capacity Management,2024-02-22,28,600.25,Active,Observed usage plus synthetic entitlement,True
+A-65a46c,P003,WorkSync,Collaborative Work Management,2024-04-27,35,428.75,Active,Observed usage plus synthetic entitlement,True
+A-8b25f2,P001,PlanCore,Strategic Portfolio Planning,2024-08-31,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-8b25f2,P002,ResourceFlow,Resource and Capacity Management,2024-07-12,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-8b25f2,P003,WorkSync,Collaborative Work Management,2024-12-11,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-fabe19,P001,PlanCore,Strategic Portfolio Planning,2024-12-08,1,0.0,Active,Synthetic entitlement,True
+A-fabe19,P002,ResourceFlow,Resource and Capacity Management,2024-11-24,1,0.0,Active,Observed usage plus synthetic entitlement,True
+A-fabe19,P003,WorkSync,Collaborative Work Management,2024-12-24,1,0.0,Active,Synthetic entitlement,True
+A-adc1f3,P001,PlanCore,Strategic Portfolio Planning,2024-11-06,3,398.0,Active,Observed usage plus synthetic entitlement,True
+A-adc1f3,P002,ResourceFlow,Resource and Capacity Management,2024-09-16,4,348.25,Active,Synthetic entitlement,True
+A-adc1f3,P003,WorkSync,Collaborative Work Management,2024-10-15,5,248.75,Active,Observed usage plus synthetic entitlement,True
+A-503d5a,P001,PlanCore,Strategic Portfolio Planning,2023-11-28,34,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-503d5a,P002,ResourceFlow,Resource and Capacity Management,2023-12-06,45,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-503d5a,P003,WorkSync,Collaborative Work Management,2024-04-01,56,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-fd7ad3,P003,WorkSync,Collaborative Work Management,2024-11-01,29,551.0,Active,Observed usage plus synthetic entitlement,True
+A-186a44,P001,PlanCore,Strategic Portfolio Planning,2024-05-06,12,0.0,Active,Observed usage plus synthetic entitlement,True
+A-186a44,P002,ResourceFlow,Resource and Capacity Management,2023-09-09,16,0.0,Active,Observed usage plus synthetic entitlement,True
+A-186a44,P003,WorkSync,Collaborative Work Management,2024-06-05,20,0.0,Active,Observed usage plus synthetic entitlement,True
+A-e888d1,P001,PlanCore,Strategic Portfolio Planning,2023-05-25,10,333.2,Active,Observed usage plus synthetic entitlement,True
+A-e888d1,P002,ResourceFlow,Resource and Capacity Management,2024-04-22,14,291.55,Active,Observed usage plus synthetic entitlement,True
+A-e888d1,P003,WorkSync,Collaborative Work Management,2024-05-27,17,208.25,Active,Observed usage plus synthetic entitlement,True
+A-69fad4,P001,PlanCore,Strategic Portfolio Planning,2023-10-06,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-69fad4,P002,ResourceFlow,Resource and Capacity Management,2024-02-13,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-69fad4,P003,WorkSync,Collaborative Work Management,2023-12-08,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9289f6,P001,PlanCore,Strategic Portfolio Planning,2024-03-19,15,490.0,Active,Observed usage plus synthetic entitlement,True
+A-9289f6,P002,ResourceFlow,Resource and Capacity Management,2024-02-05,20,428.75,Active,Observed usage plus synthetic entitlement,True
+A-9289f6,P003,WorkSync,Collaborative Work Management,2024-04-02,25,306.25,Active,Observed usage plus synthetic entitlement,True
+A-f19409,P001,PlanCore,Strategic Portfolio Planning,2023-07-31,21,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-f19409,P002,ResourceFlow,Resource and Capacity Management,2023-08-22,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-f19409,P003,WorkSync,Collaborative Work Management,2023-11-01,35,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-22f2df,P003,WorkSync,Collaborative Work Management,2024-12-19,11,209.0,Active,Synthetic entitlement,True
+A-039727,P001,PlanCore,Strategic Portfolio Planning,2024-11-29,15,1990.0,Active,Observed usage plus synthetic entitlement,True
+A-039727,P002,ResourceFlow,Resource and Capacity Management,2024-11-02,20,1741.25,Active,Observed usage plus synthetic entitlement,True
+A-039727,P003,WorkSync,Collaborative Work Management,2024-12-26,25,1243.75,Active,Synthetic entitlement,True
+A-2e3bad,P001,PlanCore,Strategic Portfolio Planning,2024-02-19,37,463.6,Active,Observed usage plus synthetic entitlement,True
+A-2e3bad,P002,ResourceFlow,Resource and Capacity Management,2024-01-22,49,405.65,Active,Observed usage plus synthetic entitlement,True
+A-2e3bad,P003,WorkSync,Collaborative Work Management,2024-09-14,61,289.75,Active,Observed usage plus synthetic entitlement,True
+A-484819,P001,PlanCore,Strategic Portfolio Planning,2023-04-17,11,1432.8,Active,Observed usage plus synthetic entitlement,True
+A-484819,P002,ResourceFlow,Resource and Capacity Management,2023-05-10,14,1253.7,Active,Observed usage plus synthetic entitlement,True
+A-484819,P003,WorkSync,Collaborative Work Management,2024-05-28,18,895.5,Active,Observed usage plus synthetic entitlement,True
+A-425e76,P001,PlanCore,Strategic Portfolio Planning,2023-08-09,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-425e76,P002,ResourceFlow,Resource and Capacity Management,2023-08-30,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-425e76,P003,WorkSync,Collaborative Work Management,2023-07-22,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e83938,P001,PlanCore,Strategic Portfolio Planning,2024-06-17,32,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e83938,P002,ResourceFlow,Resource and Capacity Management,2024-06-26,43,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ad296b,P001,PlanCore,Strategic Portfolio Planning,2024-09-03,23,744.8,Active,Observed usage plus synthetic entitlement,True
+A-ad296b,P002,ResourceFlow,Resource and Capacity Management,2024-07-15,30,651.7,Active,Observed usage plus synthetic entitlement,True
+A-ad296b,P003,WorkSync,Collaborative Work Management,2024-08-12,38,465.5,Active,Observed usage plus synthetic entitlement,True
+A-e51ec7,P001,PlanCore,Strategic Portfolio Planning,2023-11-29,6,796.0,Active,Observed usage plus synthetic entitlement,True
+A-e51ec7,P002,ResourceFlow,Resource and Capacity Management,2024-03-24,8,696.5,Active,Observed usage plus synthetic entitlement,True
+A-e51ec7,P003,WorkSync,Collaborative Work Management,2024-02-29,10,497.5,Active,Observed usage plus synthetic entitlement,True
+A-0aaf6e,P001,PlanCore,Strategic Portfolio Planning,2024-11-30,11,1432.8,Active,Observed usage plus synthetic entitlement,True
+A-0aaf6e,P002,ResourceFlow,Resource and Capacity Management,2024-08-21,14,1253.7,Active,Observed usage plus synthetic entitlement,True
+A-0aaf6e,P003,WorkSync,Collaborative Work Management,2024-06-30,18,895.5,Active,Observed usage plus synthetic entitlement,True
+A-e61e98,P001,PlanCore,Strategic Portfolio Planning,2023-10-20,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e61e98,P002,ResourceFlow,Resource and Capacity Management,2024-02-05,27,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e61e98,P003,WorkSync,Collaborative Work Management,2024-03-31,34,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-92a333,P001,PlanCore,Strategic Portfolio Planning,2024-06-21,5,68.4,Active,Observed usage plus synthetic entitlement,True
+A-92a333,P002,ResourceFlow,Resource and Capacity Management,2024-03-07,7,59.85,Active,Observed usage plus synthetic entitlement,True
+A-92a333,P003,WorkSync,Collaborative Work Management,2023-08-02,9,42.75,Active,Observed usage plus synthetic entitlement,True
+A-95b24a,P001,PlanCore,Strategic Portfolio Planning,2023-06-22,23,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-95b24a,P002,ResourceFlow,Resource and Capacity Management,2023-12-27,30,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-95b24a,P003,WorkSync,Collaborative Work Management,2023-12-20,38,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-42e5e1,P001,PlanCore,Strategic Portfolio Planning,2024-10-02,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-42e5e1,P002,ResourceFlow,Resource and Capacity Management,2024-07-09,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-42e5e1,P003,WorkSync,Collaborative Work Management,2024-09-07,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7d514c,P001,PlanCore,Strategic Portfolio Planning,2024-03-27,10,1353.2,Active,Observed usage plus synthetic entitlement,True
+A-7d514c,P002,ResourceFlow,Resource and Capacity Management,2024-04-06,14,1184.05,Active,Observed usage plus synthetic entitlement,True
+A-7d514c,P003,WorkSync,Collaborative Work Management,2024-04-08,17,845.75,Active,Observed usage plus synthetic entitlement,True
+A-65aeb5,P001,PlanCore,Strategic Portfolio Planning,2024-08-09,5,68.4,Active,Observed usage plus synthetic entitlement,True
+A-65aeb5,P002,ResourceFlow,Resource and Capacity Management,2024-02-24,7,59.85,Active,Observed usage plus synthetic entitlement,True
+A-65aeb5,P003,WorkSync,Collaborative Work Management,2024-01-28,9,42.75,Active,Observed usage plus synthetic entitlement,True
+A-e2cd1b,P001,PlanCore,Strategic Portfolio Planning,2024-05-10,10,1273.6,Active,Observed usage plus synthetic entitlement,True
+A-e2cd1b,P002,ResourceFlow,Resource and Capacity Management,2024-02-04,13,1114.4,Active,Observed usage plus synthetic entitlement,True
+A-e2cd1b,P003,WorkSync,Collaborative Work Management,2024-02-15,16,796.0,Active,Observed usage plus synthetic entitlement,True
+A-180abf,P001,PlanCore,Strategic Portfolio Planning,2024-05-25,38,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-180abf,P002,ResourceFlow,Resource and Capacity Management,2024-05-31,51,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-180abf,P003,WorkSync,Collaborative Work Management,2023-08-30,64,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-f17767,P001,PlanCore,Strategic Portfolio Planning,2023-06-12,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f17767,P002,ResourceFlow,Resource and Capacity Management,2023-03-07,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f17767,P003,WorkSync,Collaborative Work Management,2023-11-13,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5a184f,P001,PlanCore,Strategic Portfolio Planning,2024-01-07,22,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-5a184f,P002,ResourceFlow,Resource and Capacity Management,2023-12-11,29,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-5a184f,P003,WorkSync,Collaborative Work Management,2023-11-02,36,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7df7a7,P001,PlanCore,Strategic Portfolio Planning,2023-05-10,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7df7a7,P002,ResourceFlow,Resource and Capacity Management,2023-03-24,24,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7df7a7,P003,WorkSync,Collaborative Work Management,2023-01-29,30,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1ac5e0,P001,PlanCore,Strategic Portfolio Planning,2024-11-08,20,0.0,Churned,Synthetic entitlement,True
+A-1ac5e0,P002,ResourceFlow,Resource and Capacity Management,2024-10-20,26,0.0,Churned,Synthetic entitlement,True
+A-1ac5e0,P003,WorkSync,Collaborative Work Management,2024-10-20,33,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-52dd88,P001,PlanCore,Strategic Portfolio Planning,2023-11-02,18,588.0,Active,Observed usage plus synthetic entitlement,True
+A-52dd88,P002,ResourceFlow,Resource and Capacity Management,2023-03-13,24,514.5,Active,Observed usage plus synthetic entitlement,True
+A-52dd88,P003,WorkSync,Collaborative Work Management,2023-03-27,30,367.5,Active,Observed usage plus synthetic entitlement,True
+A-bece89,P001,PlanCore,Strategic Portfolio Planning,2024-04-14,23,744.8,Active,Observed usage plus synthetic entitlement,True
+A-bece89,P002,ResourceFlow,Resource and Capacity Management,2024-03-31,30,651.7,Active,Observed usage plus synthetic entitlement,True
+A-bece89,P003,WorkSync,Collaborative Work Management,2024-09-10,38,465.5,Active,Observed usage plus synthetic entitlement,True
+A-029f69,P001,PlanCore,Strategic Portfolio Planning,2024-07-25,20,258.4,Active,Observed usage plus synthetic entitlement,True
+A-029f69,P002,ResourceFlow,Resource and Capacity Management,2024-08-25,27,226.1,Active,Observed usage plus synthetic entitlement,True
+A-029f69,P003,WorkSync,Collaborative Work Management,2024-08-09,34,161.5,Active,Observed usage plus synthetic entitlement,True
+A-5c046d,P001,PlanCore,Strategic Portfolio Planning,2024-11-25,56,7402.8,Active,Observed usage plus synthetic entitlement,True
+A-5c046d,P002,ResourceFlow,Resource and Capacity Management,2024-11-23,74,6477.45,Active,Observed usage plus synthetic entitlement,True
+A-5c046d,P003,WorkSync,Collaborative Work Management,2024-08-21,93,4626.75,Active,Observed usage plus synthetic entitlement,True
+A-fb186e,P001,PlanCore,Strategic Portfolio Planning,2024-11-14,17,0.0,Active,Synthetic entitlement,True
+A-fb186e,P002,ResourceFlow,Resource and Capacity Management,2024-11-16,23,0.0,Active,Synthetic entitlement,True
+A-fb186e,P003,WorkSync,Collaborative Work Management,2024-12-31,29,0.0,Active,Synthetic entitlement,True
+A-ae052e,P001,PlanCore,Strategic Portfolio Planning,2024-03-03,23,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9f9299,P001,PlanCore,Strategic Portfolio Planning,2024-04-09,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9f9299,P002,ResourceFlow,Resource and Capacity Management,2023-11-17,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9f9299,P003,WorkSync,Collaborative Work Management,2024-03-29,28,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-96e141,P001,PlanCore,Strategic Portfolio Planning,2024-04-20,15,1990.0,Active,Observed usage plus synthetic entitlement,True
+A-96e141,P002,ResourceFlow,Resource and Capacity Management,2023-11-15,20,1741.25,Active,Observed usage plus synthetic entitlement,True
+A-96e141,P003,WorkSync,Collaborative Work Management,2024-05-31,25,1243.75,Active,Observed usage plus synthetic entitlement,True
+A-117171,P002,ResourceFlow,Resource and Capacity Management,2024-09-12,36,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-117171,P003,WorkSync,Collaborative Work Management,2024-12-11,45,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-313be3,P001,PlanCore,Strategic Portfolio Planning,2024-10-06,28,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-313be3,P002,ResourceFlow,Resource and Capacity Management,2024-02-08,38,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-313be3,P003,WorkSync,Collaborative Work Management,2024-03-03,47,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-671f31,P001,PlanCore,Strategic Portfolio Planning,2024-12-19,49,0.0,Active,Synthetic entitlement,True
+A-671f31,P002,ResourceFlow,Resource and Capacity Management,2024-12-30,66,0.0,Active,Synthetic entitlement,True
+A-671f31,P003,WorkSync,Collaborative Work Management,2024-12-18,82,0.0,Active,Observed usage plus synthetic entitlement,True
+A-bbc346,P001,PlanCore,Strategic Portfolio Planning,2024-09-07,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-bbc346,P002,ResourceFlow,Resource and Capacity Management,2024-09-22,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c16101,P001,PlanCore,Strategic Portfolio Planning,2024-09-06,4,137.2,Active,Observed usage plus synthetic entitlement,True
+A-c16101,P002,ResourceFlow,Resource and Capacity Management,2024-09-06,6,120.05,Active,Observed usage plus synthetic entitlement,True
+A-c16101,P003,WorkSync,Collaborative Work Management,2024-10-24,7,85.75,Active,Observed usage plus synthetic entitlement,True
+A-50f3f7,P001,PlanCore,Strategic Portfolio Planning,2024-02-27,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-50f3f7,P002,ResourceFlow,Resource and Capacity Management,2024-04-18,25,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-50f3f7,P003,WorkSync,Collaborative Work Management,2024-07-17,31,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7da956,P001,PlanCore,Strategic Portfolio Planning,2024-08-05,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7da956,P002,ResourceFlow,Resource and Capacity Management,2024-07-07,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7da956,P003,WorkSync,Collaborative Work Management,2024-07-27,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-019782,P001,PlanCore,Strategic Portfolio Planning,2023-07-15,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-019782,P002,ResourceFlow,Resource and Capacity Management,2023-10-16,12,0.0,Active,Observed usage plus synthetic entitlement,True
+A-019782,P003,WorkSync,Collaborative Work Management,2023-05-25,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-df10db,P001,PlanCore,Strategic Portfolio Planning,2023-11-03,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-df10db,P002,ResourceFlow,Resource and Capacity Management,2024-02-04,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-df10db,P003,WorkSync,Collaborative Work Management,2024-04-23,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3932db,P001,PlanCore,Strategic Portfolio Planning,2024-07-03,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3932db,P002,ResourceFlow,Resource and Capacity Management,2024-06-04,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3932db,P003,WorkSync,Collaborative Work Management,2023-11-08,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4f18f0,P001,PlanCore,Strategic Portfolio Planning,2024-12-06,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4f18f0,P002,ResourceFlow,Resource and Capacity Management,2024-08-04,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4f18f0,P003,WorkSync,Collaborative Work Management,2024-04-21,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4c6f11,P001,PlanCore,Strategic Portfolio Planning,2024-03-25,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4c6f11,P002,ResourceFlow,Resource and Capacity Management,2024-10-22,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4c6f11,P003,WorkSync,Collaborative Work Management,2024-05-09,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8ae05d,P001,PlanCore,Strategic Portfolio Planning,2024-06-29,52,0.0,Active,Synthetic entitlement,True
+A-8ae05d,P002,ResourceFlow,Resource and Capacity Management,2024-12-20,69,0.0,Active,Synthetic entitlement,True
+A-8ae05d,P003,WorkSync,Collaborative Work Management,2024-11-19,86,0.0,Active,Observed usage plus synthetic entitlement,True
+A-b78bf8,P001,PlanCore,Strategic Portfolio Planning,2024-12-30,20,995.08,Active,Synthetic entitlement,True
+A-b78bf8,P003,WorkSync,Collaborative Work Management,2024-11-15,33,621.92,Active,Observed usage plus synthetic entitlement,True
+A-eafc6e,P001,PlanCore,Strategic Portfolio Planning,2024-08-22,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-eafc6e,P002,ResourceFlow,Resource and Capacity Management,2024-06-16,24,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-eafc6e,P003,WorkSync,Collaborative Work Management,2023-08-04,30,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-37f969,P001,PlanCore,Strategic Portfolio Planning,2024-07-01,18,2388.0,Active,Observed usage plus synthetic entitlement,True
+A-37f969,P002,ResourceFlow,Resource and Capacity Management,2024-06-26,24,2089.5,Active,Observed usage plus synthetic entitlement,True
+A-37f969,P003,WorkSync,Collaborative Work Management,2023-10-14,30,1492.5,Active,Observed usage plus synthetic entitlement,True
+A-10b8f2,P001,PlanCore,Strategic Portfolio Planning,2023-09-19,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-10b8f2,P002,ResourceFlow,Resource and Capacity Management,2023-10-04,38,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-10b8f2,P003,WorkSync,Collaborative Work Management,2024-01-28,48,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-439b2f,P001,PlanCore,Strategic Portfolio Planning,2024-12-21,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-439b2f,P002,ResourceFlow,Resource and Capacity Management,2024-02-21,21,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-439b2f,P003,WorkSync,Collaborative Work Management,2024-05-13,26,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-544d0a,P001,PlanCore,Strategic Portfolio Planning,2024-09-11,1,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-544d0a,P002,ResourceFlow,Resource and Capacity Management,2024-09-28,2,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-544d0a,P003,WorkSync,Collaborative Work Management,2024-10-22,2,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ba6516,P001,PlanCore,Strategic Portfolio Planning,2024-06-13,16,2149.2,Active,Observed usage plus synthetic entitlement,True
+A-ba6516,P002,ResourceFlow,Resource and Capacity Management,2024-03-24,22,1880.55,Active,Observed usage plus synthetic entitlement,True
+A-ba6516,P003,WorkSync,Collaborative Work Management,2024-04-08,27,1343.25,Active,Observed usage plus synthetic entitlement,True
+A-712426,P001,PlanCore,Strategic Portfolio Planning,2024-12-02,38,0.0,Active,Synthetic entitlement,True
+A-712426,P002,ResourceFlow,Resource and Capacity Management,2024-12-04,50,0.0,Active,Synthetic entitlement,True
+A-712426,P003,WorkSync,Collaborative Work Management,2024-11-19,63,0.0,Active,Observed usage plus synthetic entitlement,True
+A-038089,P002,ResourceFlow,Resource and Capacity Management,2024-08-08,4,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-038089,P003,WorkSync,Collaborative Work Management,2024-06-27,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-afa505,P001,PlanCore,Strategic Portfolio Planning,2024-02-27,42,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-afa505,P002,ResourceFlow,Resource and Capacity Management,2024-01-02,56,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-afa505,P003,WorkSync,Collaborative Work Management,2024-05-21,70,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d5a319,P001,PlanCore,Strategic Portfolio Planning,2023-07-21,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d5a319,P002,ResourceFlow,Resource and Capacity Management,2023-07-21,12,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d5a319,P003,WorkSync,Collaborative Work Management,2023-12-21,15,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-f97b9a,P001,PlanCore,Strategic Portfolio Planning,2023-08-23,10,313.6,Active,Observed usage plus synthetic entitlement,True
+A-f97b9a,P002,ResourceFlow,Resource and Capacity Management,2024-02-03,13,274.4,Active,Observed usage plus synthetic entitlement,True
+A-f97b9a,P003,WorkSync,Collaborative Work Management,2023-10-30,16,196.0,Active,Observed usage plus synthetic entitlement,True
+A-2f6a32,P001,PlanCore,Strategic Portfolio Planning,2024-11-20,11,144.4,Active,Observed usage plus synthetic entitlement,True
+A-2f6a32,P002,ResourceFlow,Resource and Capacity Management,2024-09-17,15,126.35,Active,Observed usage plus synthetic entitlement,True
+A-2f6a32,P003,WorkSync,Collaborative Work Management,2024-10-11,19,90.25,Active,Observed usage plus synthetic entitlement,True
+A-856b1e,P001,PlanCore,Strategic Portfolio Planning,2024-01-18,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-856b1e,P002,ResourceFlow,Resource and Capacity Management,2024-03-04,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-856b1e,P003,WorkSync,Collaborative Work Management,2024-02-14,19,0.0,Active,Observed usage plus synthetic entitlement,True
+A-17939a,P003,WorkSync,Collaborative Work Management,2024-12-29,14,266.0,Active,Synthetic entitlement,True
+A-d27f50,P001,PlanCore,Strategic Portfolio Planning,2024-12-02,26,334.4,Active,Observed usage plus synthetic entitlement,True
+A-d27f50,P002,ResourceFlow,Resource and Capacity Management,2024-11-01,35,292.6,Active,Observed usage plus synthetic entitlement,True
+A-d27f50,P003,WorkSync,Collaborative Work Management,2024-12-01,44,209.0,Active,Observed usage plus synthetic entitlement,True
+A-e36807,P001,PlanCore,Strategic Portfolio Planning,2024-10-09,5,716.4,Active,Observed usage plus synthetic entitlement,True
+A-e36807,P002,ResourceFlow,Resource and Capacity Management,2024-08-21,7,626.85,Active,Observed usage plus synthetic entitlement,True
+A-e36807,P003,WorkSync,Collaborative Work Management,2024-09-04,9,447.75,Active,Observed usage plus synthetic entitlement,True
+A-ff79f2,P001,PlanCore,Strategic Portfolio Planning,2024-08-28,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ff79f2,P002,ResourceFlow,Resource and Capacity Management,2024-09-22,15,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ff79f2,P003,WorkSync,Collaborative Work Management,2024-07-27,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-5b1bcd,P001,PlanCore,Strategic Portfolio Planning,2023-10-04,44,1430.8,Active,Observed usage plus synthetic entitlement,True
+A-5b1bcd,P002,ResourceFlow,Resource and Capacity Management,2024-01-21,58,1251.95,Active,Observed usage plus synthetic entitlement,True
+A-5b1bcd,P003,WorkSync,Collaborative Work Management,2023-09-28,73,894.25,Active,Observed usage plus synthetic entitlement,True
+A-71615e,P001,PlanCore,Strategic Portfolio Planning,2024-08-09,9,294.0,Active,Observed usage plus synthetic entitlement,True
+A-71615e,P002,ResourceFlow,Resource and Capacity Management,2024-07-21,12,257.25,Active,Observed usage plus synthetic entitlement,True
+A-71615e,P003,WorkSync,Collaborative Work Management,2024-10-01,15,183.75,Active,Observed usage plus synthetic entitlement,True
+A-794a0b,P001,PlanCore,Strategic Portfolio Planning,2024-04-07,19,2467.6,Active,Observed usage plus synthetic entitlement,True
+A-794a0b,P002,ResourceFlow,Resource and Capacity Management,2023-12-25,25,2159.15,Active,Observed usage plus synthetic entitlement,True
+A-794a0b,P003,WorkSync,Collaborative Work Management,2024-06-13,31,1542.25,Active,Observed usage plus synthetic entitlement,True
+A-86902e,P001,PlanCore,Strategic Portfolio Planning,2023-08-06,20,2706.4,Active,Observed usage plus synthetic entitlement,True
+A-86902e,P002,ResourceFlow,Resource and Capacity Management,2023-07-28,27,2368.1,Active,Observed usage plus synthetic entitlement,True
+A-86902e,P003,WorkSync,Collaborative Work Management,2023-10-30,34,1691.5,Active,Observed usage plus synthetic entitlement,True
+A-0532a9,P001,PlanCore,Strategic Portfolio Planning,2024-10-26,11,496.53,Active,Observed usage plus synthetic entitlement,True
+A-0532a9,P002,ResourceFlow,Resource and Capacity Management,2024-09-25,15,434.47,Active,Observed usage plus synthetic entitlement,True
+A-9779ad,P001,PlanCore,Strategic Portfolio Planning,2024-08-26,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9779ad,P002,ResourceFlow,Resource and Capacity Management,2024-09-20,32,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9779ad,P003,WorkSync,Collaborative Work Management,2024-08-13,40,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f45426,P001,PlanCore,Strategic Portfolio Planning,2024-11-05,5,271.38,Active,Observed usage plus synthetic entitlement,True
+A-f45426,P003,WorkSync,Collaborative Work Management,2024-10-11,9,169.62,Active,Observed usage plus synthetic entitlement,True
+A-c1e51e,P001,PlanCore,Strategic Portfolio Planning,2024-11-11,25,479.38,Active,Observed usage plus synthetic entitlement,True
+A-c1e51e,P003,WorkSync,Collaborative Work Management,2024-11-05,41,299.62,Active,Observed usage plus synthetic entitlement,True
+A-fa3095,P001,PlanCore,Strategic Portfolio Planning,2024-05-08,42,532.0,Active,Observed usage plus synthetic entitlement,True
+A-fa3095,P002,ResourceFlow,Resource and Capacity Management,2024-03-09,56,465.5,Active,Observed usage plus synthetic entitlement,True
+A-fa3095,P003,WorkSync,Collaborative Work Management,2023-09-03,70,332.5,Active,Observed usage plus synthetic entitlement,True
+A-ad64c6,P001,PlanCore,Strategic Portfolio Planning,2024-06-17,17,2228.8,Active,Observed usage plus synthetic entitlement,True
+A-ad64c6,P002,ResourceFlow,Resource and Capacity Management,2024-04-22,22,1950.2,Active,Observed usage plus synthetic entitlement,True
+A-ad64c6,P003,WorkSync,Collaborative Work Management,2024-06-19,28,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-39b19f,P001,PlanCore,Strategic Portfolio Planning,2023-08-31,8,98.8,Active,Observed usage plus synthetic entitlement,True
+A-39b19f,P002,ResourceFlow,Resource and Capacity Management,2023-07-28,10,86.45,Active,Observed usage plus synthetic entitlement,True
+A-39b19f,P003,WorkSync,Collaborative Work Management,2023-07-21,13,61.75,Active,Observed usage plus synthetic entitlement,True
+A-56962b,P001,PlanCore,Strategic Portfolio Planning,2024-06-24,98,12974.8,Active,Synthetic entitlement,True
+A-56962b,P002,ResourceFlow,Resource and Capacity Management,2024-08-03,130,11352.95,Active,Observed usage plus synthetic entitlement,True
+A-56962b,P003,WorkSync,Collaborative Work Management,2024-09-25,163,8109.25,Active,Observed usage plus synthetic entitlement,True
+A-e60f9d,P002,ResourceFlow,Resource and Capacity Management,2024-09-18,30,421.17,Active,Observed usage plus synthetic entitlement,True
+A-e60f9d,P003,WorkSync,Collaborative Work Management,2024-10-21,38,300.83,Active,Observed usage plus synthetic entitlement,True
+A-88c6ca,P001,PlanCore,Strategic Portfolio Planning,2024-11-25,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-88c6ca,P003,WorkSync,Collaborative Work Management,2024-11-30,23,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-158f4e,P001,PlanCore,Strategic Portfolio Planning,2023-10-01,37,4855.6,Active,Observed usage plus synthetic entitlement,True
+A-158f4e,P002,ResourceFlow,Resource and Capacity Management,2023-10-15,49,4248.65,Active,Observed usage plus synthetic entitlement,True
+A-158f4e,P003,WorkSync,Collaborative Work Management,2023-06-05,61,3034.75,Active,Observed usage plus synthetic entitlement,True
+A-5b051a,P001,PlanCore,Strategic Portfolio Planning,2024-11-26,13,663.38,Active,Observed usage plus synthetic entitlement,True
+A-5b051a,P003,WorkSync,Collaborative Work Management,2024-10-18,22,414.62,Active,Observed usage plus synthetic entitlement,True
+A-296d7c,P001,PlanCore,Strategic Portfolio Planning,2024-09-03,4,117.6,Active,Observed usage plus synthetic entitlement,True
+A-296d7c,P002,ResourceFlow,Resource and Capacity Management,2024-04-11,5,102.9,Active,Observed usage plus synthetic entitlement,True
+A-296d7c,P003,WorkSync,Collaborative Work Management,2024-05-03,6,73.5,Active,Observed usage plus synthetic entitlement,True
+A-1619f8,P002,ResourceFlow,Resource and Capacity Management,2024-06-02,23,321.42,Active,Observed usage plus synthetic entitlement,True
+A-1619f8,P003,WorkSync,Collaborative Work Management,2024-07-22,29,229.58,Active,Observed usage plus synthetic entitlement,True
+A-a1b80b,P001,PlanCore,Strategic Portfolio Planning,2024-07-30,10,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a1b80b,P002,ResourceFlow,Resource and Capacity Management,2024-03-17,13,0.0,Active,Observed usage plus synthetic entitlement,True
+A-a1b80b,P003,WorkSync,Collaborative Work Management,2024-05-21,16,0.0,Active,Observed usage plus synthetic entitlement,True
+A-139c3b,P001,PlanCore,Strategic Portfolio Planning,2024-12-10,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-139c3b,P003,WorkSync,Collaborative Work Management,2024-11-21,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-702032,P001,PlanCore,Strategic Portfolio Planning,2024-11-02,17,731.73,Active,Observed usage plus synthetic entitlement,True
+A-702032,P002,ResourceFlow,Resource and Capacity Management,2024-07-07,22,640.27,Active,Observed usage plus synthetic entitlement,True
+A-7a0d69,P001,PlanCore,Strategic Portfolio Planning,2024-09-02,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7a0d69,P002,ResourceFlow,Resource and Capacity Management,2024-06-19,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7a0d69,P003,WorkSync,Collaborative Work Management,2024-07-15,16,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-22d9d2,P001,PlanCore,Strategic Portfolio Planning,2024-03-22,19,627.2,Active,Observed usage plus synthetic entitlement,True
+A-22d9d2,P002,ResourceFlow,Resource and Capacity Management,2024-04-05,26,548.8,Active,Observed usage plus synthetic entitlement,True
+A-22d9d2,P003,WorkSync,Collaborative Work Management,2024-06-11,32,392.0,Active,Observed usage plus synthetic entitlement,True
+A-b9eed8,P001,PlanCore,Strategic Portfolio Planning,2024-07-06,11,136.8,Active,Observed usage plus synthetic entitlement,True
+A-b9eed8,P002,ResourceFlow,Resource and Capacity Management,2024-07-22,14,119.7,Active,Observed usage plus synthetic entitlement,True
+A-b9eed8,P003,WorkSync,Collaborative Work Management,2024-04-18,18,85.5,Active,Observed usage plus synthetic entitlement,True
+A-dfbd31,P001,PlanCore,Strategic Portfolio Planning,2024-05-23,8,106.4,Active,Observed usage plus synthetic entitlement,True
+A-dfbd31,P002,ResourceFlow,Resource and Capacity Management,2024-07-18,11,93.1,Active,Observed usage plus synthetic entitlement,True
+A-dfbd31,P003,WorkSync,Collaborative Work Management,2024-08-19,14,66.5,Active,Observed usage plus synthetic entitlement,True
+A-8e47ca,P001,PlanCore,Strategic Portfolio Planning,2024-02-16,15,1990.0,Active,Observed usage plus synthetic entitlement,True
+A-8e47ca,P002,ResourceFlow,Resource and Capacity Management,2024-02-15,20,1741.25,Active,Observed usage plus synthetic entitlement,True
+A-8e47ca,P003,WorkSync,Collaborative Work Management,2024-07-04,25,1243.75,Active,Observed usage plus synthetic entitlement,True
+A-4437e4,P001,PlanCore,Strategic Portfolio Planning,2024-04-24,5,68.4,Active,Observed usage plus synthetic entitlement,True
+A-4437e4,P002,ResourceFlow,Resource and Capacity Management,2024-03-19,7,59.85,Active,Observed usage plus synthetic entitlement,True
+A-4437e4,P003,WorkSync,Collaborative Work Management,2023-12-29,9,42.75,Active,Observed usage plus synthetic entitlement,True
+A-779e4e,P001,PlanCore,Strategic Portfolio Planning,2023-06-16,59,744.8,Active,Observed usage plus synthetic entitlement,True
+A-779e4e,P002,ResourceFlow,Resource and Capacity Management,2023-01-02,78,651.7,Active,Observed usage plus synthetic entitlement,True
+A-779e4e,P003,WorkSync,Collaborative Work Management,2023-01-25,98,465.5,Active,Observed usage plus synthetic entitlement,True
+A-53f4e3,P001,PlanCore,Strategic Portfolio Planning,2024-07-02,17,757.87,Active,Observed usage plus synthetic entitlement,True
+A-53f4e3,P002,ResourceFlow,Resource and Capacity Management,2024-11-25,23,663.13,Active,Observed usage plus synthetic entitlement,True
+A-692f18,P001,PlanCore,Strategic Portfolio Planning,2024-08-22,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-692f18,P002,ResourceFlow,Resource and Capacity Management,2024-08-24,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-692f18,P003,WorkSync,Collaborative Work Management,2024-07-29,28,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-13466a,P001,PlanCore,Strategic Portfolio Planning,2024-12-07,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-13466a,P002,ResourceFlow,Resource and Capacity Management,2024-10-06,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-13466a,P003,WorkSync,Collaborative Work Management,2023-12-07,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1986ca,P001,PlanCore,Strategic Portfolio Planning,2024-09-27,12,1592.0,Active,Observed usage plus synthetic entitlement,True
+A-1986ca,P002,ResourceFlow,Resource and Capacity Management,2024-01-20,16,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-1986ca,P003,WorkSync,Collaborative Work Management,2023-11-04,20,995.0,Active,Observed usage plus synthetic entitlement,True
+A-0cc442,P001,PlanCore,Strategic Portfolio Planning,2024-07-18,27,3582.0,Active,Observed usage plus synthetic entitlement,True
+A-0cc442,P002,ResourceFlow,Resource and Capacity Management,2024-10-11,36,3134.25,Active,Observed usage plus synthetic entitlement,True
+A-0cc442,P003,WorkSync,Collaborative Work Management,2024-09-23,45,2238.75,Active,Observed usage plus synthetic entitlement,True
+A-c608c8,P001,PlanCore,Strategic Portfolio Planning,2024-04-28,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-c608c8,P002,ResourceFlow,Resource and Capacity Management,2024-03-08,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-c608c8,P003,WorkSync,Collaborative Work Management,2023-09-08,21,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3be56b,P001,PlanCore,Strategic Portfolio Planning,2024-06-05,12,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3be56b,P002,ResourceFlow,Resource and Capacity Management,2024-01-31,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3be56b,P003,WorkSync,Collaborative Work Management,2023-11-13,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-354f12,P001,PlanCore,Strategic Portfolio Planning,2024-09-02,4,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-354f12,P002,ResourceFlow,Resource and Capacity Management,2024-09-13,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-354f12,P003,WorkSync,Collaborative Work Management,2024-09-26,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-68f37c,P001,PlanCore,Strategic Portfolio Planning,2023-07-16,2,318.4,Active,Observed usage plus synthetic entitlement,True
+A-68f37c,P002,ResourceFlow,Resource and Capacity Management,2024-01-22,3,278.6,Active,Observed usage plus synthetic entitlement,True
+A-68f37c,P003,WorkSync,Collaborative Work Management,2023-08-10,4,199.0,Active,Observed usage plus synthetic entitlement,True
+A-aa9511,P001,PlanCore,Strategic Portfolio Planning,2024-01-30,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-aa9511,P002,ResourceFlow,Resource and Capacity Management,2023-11-23,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-aa9511,P003,WorkSync,Collaborative Work Management,2024-01-15,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-af0cd2,P001,PlanCore,Strategic Portfolio Planning,2023-02-04,34,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-af0cd2,P002,ResourceFlow,Resource and Capacity Management,2023-04-15,46,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-af0cd2,P003,WorkSync,Collaborative Work Management,2023-04-11,57,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bd4513,P001,PlanCore,Strategic Portfolio Planning,2024-11-06,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bd4513,P003,WorkSync,Collaborative Work Management,2024-12-01,50,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c222ab,P001,PlanCore,Strategic Portfolio Planning,2024-10-09,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-c222ab,P002,ResourceFlow,Resource and Capacity Management,2024-11-18,26,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-34d880,P001,PlanCore,Strategic Portfolio Planning,2024-06-13,3,398.0,Active,Observed usage plus synthetic entitlement,True
+A-34d880,P002,ResourceFlow,Resource and Capacity Management,2024-05-05,4,348.25,Active,Observed usage plus synthetic entitlement,True
+A-34d880,P003,WorkSync,Collaborative Work Management,2024-08-17,5,248.75,Active,Observed usage plus synthetic entitlement,True
+A-508199,P001,PlanCore,Strategic Portfolio Planning,2024-04-20,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-508199,P002,ResourceFlow,Resource and Capacity Management,2024-02-17,15,0.0,Active,Synthetic entitlement,True
+A-508199,P003,WorkSync,Collaborative Work Management,2024-02-16,19,0.0,Active,Observed usage plus synthetic entitlement,True
+A-f03140,P001,PlanCore,Strategic Portfolio Planning,2023-12-15,16,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f03140,P002,ResourceFlow,Resource and Capacity Management,2023-11-29,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f03140,P003,WorkSync,Collaborative Work Management,2024-07-10,27,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-410e86,P001,PlanCore,Strategic Portfolio Planning,2024-11-29,14,1910.4,Active,Synthetic entitlement,True
+A-410e86,P002,ResourceFlow,Resource and Capacity Management,2024-12-06,19,1671.6,Active,Synthetic entitlement,True
+A-410e86,P003,WorkSync,Collaborative Work Management,2024-11-29,24,1194.0,Active,Synthetic entitlement,True
+A-fa2041,P001,PlanCore,Strategic Portfolio Planning,2024-09-16,23,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-fa2041,P002,ResourceFlow,Resource and Capacity Management,2024-09-29,31,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-fa2041,P003,WorkSync,Collaborative Work Management,2024-09-29,39,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-de58ca,P001,PlanCore,Strategic Portfolio Planning,2023-10-23,22,2865.6,Active,Observed usage plus synthetic entitlement,True
+A-de58ca,P002,ResourceFlow,Resource and Capacity Management,2023-10-04,29,2507.4,Active,Observed usage plus synthetic entitlement,True
+A-de58ca,P003,WorkSync,Collaborative Work Management,2023-08-26,36,1791.0,Active,Observed usage plus synthetic entitlement,True
+A-05d3b3,P001,PlanCore,Strategic Portfolio Planning,2023-09-30,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-05d3b3,P002,ResourceFlow,Resource and Capacity Management,2024-02-05,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-05d3b3,P003,WorkSync,Collaborative Work Management,2023-10-14,19,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-249769,P001,PlanCore,Strategic Portfolio Planning,2024-06-21,4,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-249769,P002,ResourceFlow,Resource and Capacity Management,2024-08-03,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-249769,P003,WorkSync,Collaborative Work Management,2024-06-27,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e43bf7,P001,PlanCore,Strategic Portfolio Planning,2023-09-25,26,3502.4,Active,Observed usage plus synthetic entitlement,True
+A-e43bf7,P002,ResourceFlow,Resource and Capacity Management,2023-10-05,35,3064.6,Active,Observed usage plus synthetic entitlement,True
+A-e43bf7,P003,WorkSync,Collaborative Work Management,2023-06-20,44,2189.0,Active,Observed usage plus synthetic entitlement,True
+A-eb2fdc,P001,PlanCore,Strategic Portfolio Planning,2024-03-27,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-eb2fdc,P002,ResourceFlow,Resource and Capacity Management,2024-06-25,25,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-eb2fdc,P003,WorkSync,Collaborative Work Management,2024-07-18,31,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e1462e,P001,PlanCore,Strategic Portfolio Planning,2023-10-15,9,114.0,Active,Observed usage plus synthetic entitlement,True
+A-e1462e,P002,ResourceFlow,Resource and Capacity Management,2023-07-06,12,99.75,Active,Observed usage plus synthetic entitlement,True
+A-e1462e,P003,WorkSync,Collaborative Work Management,2023-10-07,15,71.25,Active,Observed usage plus synthetic entitlement,True
+A-cab532,P001,PlanCore,Strategic Portfolio Planning,2023-06-01,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cab532,P002,ResourceFlow,Resource and Capacity Management,2024-04-05,28,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cab532,P003,WorkSync,Collaborative Work Management,2023-10-28,35,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9123ac,P001,PlanCore,Strategic Portfolio Planning,2023-10-28,11,1432.8,Active,Observed usage plus synthetic entitlement,True
+A-9123ac,P002,ResourceFlow,Resource and Capacity Management,2024-05-15,14,1253.7,Active,Observed usage plus synthetic entitlement,True
+A-9123ac,P003,WorkSync,Collaborative Work Management,2024-01-18,18,895.5,Active,Observed usage plus synthetic entitlement,True
+A-6e08f3,P001,PlanCore,Strategic Portfolio Planning,2024-08-02,8,98.8,Active,Observed usage plus synthetic entitlement,True
+A-6e08f3,P002,ResourceFlow,Resource and Capacity Management,2023-11-19,10,86.45,Active,Observed usage plus synthetic entitlement,True
+A-6e08f3,P003,WorkSync,Collaborative Work Management,2023-10-13,13,61.75,Active,Observed usage plus synthetic entitlement,True
+A-d922bf,P001,PlanCore,Strategic Portfolio Planning,2024-01-31,5,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d922bf,P002,ResourceFlow,Resource and Capacity Management,2024-03-01,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d922bf,P003,WorkSync,Collaborative Work Management,2023-10-28,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8ed5dd,P001,PlanCore,Strategic Portfolio Planning,2023-11-08,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-8ed5dd,P002,ResourceFlow,Resource and Capacity Management,2023-09-13,12,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-8ed5dd,P003,WorkSync,Collaborative Work Management,2023-12-08,15,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7c6b6b,P002,ResourceFlow,Resource and Capacity Management,2024-12-04,18,657.42,Active,Synthetic entitlement,True
+A-7c6b6b,P003,WorkSync,Collaborative Work Management,2024-12-30,23,469.58,Active,Synthetic entitlement,True
+A-3c1a3f,P001,PlanCore,Strategic Portfolio Planning,2024-01-24,4,53.2,Active,Observed usage plus synthetic entitlement,True
+A-3c1a3f,P002,ResourceFlow,Resource and Capacity Management,2024-01-09,6,46.55,Active,Observed usage plus synthetic entitlement,True
+A-3c1a3f,P003,WorkSync,Collaborative Work Management,2024-02-14,7,33.25,Active,Observed usage plus synthetic entitlement,True
+A-b48f73,P002,ResourceFlow,Resource and Capacity Management,2024-12-18,64,0.0,Trial,Synthetic entitlement,True
+A-76fa4d,P001,PlanCore,Strategic Portfolio Planning,2024-12-29,41,1803.2,Active,Synthetic entitlement,True
+A-76fa4d,P002,ResourceFlow,Resource and Capacity Management,2024-12-21,55,1577.8,Active,Synthetic entitlement,True
+A-b2af2e,P002,ResourceFlow,Resource and Capacity Management,2024-10-05,43,598.5,Active,Observed usage plus synthetic entitlement,True
+A-b2af2e,P003,WorkSync,Collaborative Work Management,2024-08-27,54,427.5,Active,Observed usage plus synthetic entitlement,True
+A-9bfc9f,P001,PlanCore,Strategic Portfolio Planning,2023-09-14,36,1176.0,Active,Observed usage plus synthetic entitlement,True
+A-9bfc9f,P002,ResourceFlow,Resource and Capacity Management,2024-04-01,48,1029.0,Active,Observed usage plus synthetic entitlement,True
+A-9bfc9f,P003,WorkSync,Collaborative Work Management,2024-05-20,60,735.0,Active,Observed usage plus synthetic entitlement,True
+A-4ae22a,P001,PlanCore,Strategic Portfolio Planning,2024-08-18,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4ae22a,P002,ResourceFlow,Resource and Capacity Management,2024-10-28,22,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4ae22a,P003,WorkSync,Collaborative Work Management,2024-08-13,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-fda07f,P001,PlanCore,Strategic Portfolio Planning,2024-09-11,8,106.4,Active,Observed usage plus synthetic entitlement,True
+A-fda07f,P002,ResourceFlow,Resource and Capacity Management,2024-11-01,11,93.1,Active,Observed usage plus synthetic entitlement,True
+A-fda07f,P003,WorkSync,Collaborative Work Management,2024-10-25,14,66.5,Active,Observed usage plus synthetic entitlement,True
+A-de24d5,P001,PlanCore,Strategic Portfolio Planning,2024-11-05,3,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-977ca0,P001,PlanCore,Strategic Portfolio Planning,2023-03-07,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-977ca0,P002,ResourceFlow,Resource and Capacity Management,2023-07-10,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-977ca0,P003,WorkSync,Collaborative Work Management,2023-07-06,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ab438f,P001,PlanCore,Strategic Portfolio Planning,2024-11-20,46,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ab438f,P003,WorkSync,Collaborative Work Management,2024-09-18,77,0.0,Churned,Synthetic entitlement,True
+A-e89151,P001,PlanCore,Strategic Portfolio Planning,2024-05-05,26,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e89151,P002,ResourceFlow,Resource and Capacity Management,2024-04-02,35,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e89151,P003,WorkSync,Collaborative Work Management,2023-11-09,44,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-40906c,P001,PlanCore,Strategic Portfolio Planning,2024-08-30,55,1803.2,Active,Observed usage plus synthetic entitlement,True
+A-40906c,P002,ResourceFlow,Resource and Capacity Management,2024-05-28,74,1577.8,Active,Observed usage plus synthetic entitlement,True
+A-40906c,P003,WorkSync,Collaborative Work Management,2024-08-24,92,1127.0,Active,Observed usage plus synthetic entitlement,True
+A-81edc3,P001,PlanCore,Strategic Portfolio Planning,2023-10-30,3,398.0,Active,Observed usage plus synthetic entitlement,True
+A-81edc3,P002,ResourceFlow,Resource and Capacity Management,2024-02-22,4,348.25,Active,Observed usage plus synthetic entitlement,True
+A-81edc3,P003,WorkSync,Collaborative Work Management,2023-12-23,5,248.75,Active,Observed usage plus synthetic entitlement,True
+A-328bd0,P001,PlanCore,Strategic Portfolio Planning,2023-11-05,11,352.8,Active,Observed usage plus synthetic entitlement,True
+A-328bd0,P002,ResourceFlow,Resource and Capacity Management,2023-09-13,14,308.7,Active,Observed usage plus synthetic entitlement,True
+A-328bd0,P003,WorkSync,Collaborative Work Management,2023-10-31,18,220.5,Active,Observed usage plus synthetic entitlement,True
+A-b3fe05,P001,PlanCore,Strategic Portfolio Planning,2024-09-19,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-b3fe05,P002,ResourceFlow,Resource and Capacity Management,2024-06-23,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-b3fe05,P003,WorkSync,Collaborative Work Management,2024-11-13,19,0.0,Active,Observed usage plus synthetic entitlement,True
+A-09540c,P002,ResourceFlow,Resource and Capacity Management,2024-08-08,54,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-09540c,P003,WorkSync,Collaborative Work Management,2024-05-22,67,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e693b6,P001,PlanCore,Strategic Portfolio Planning,2023-12-05,33,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e693b6,P002,ResourceFlow,Resource and Capacity Management,2024-02-04,44,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e693b6,P003,WorkSync,Collaborative Work Management,2023-09-11,55,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-2446e3,P001,PlanCore,Strategic Portfolio Planning,2024-04-16,16,2149.2,Active,Observed usage plus synthetic entitlement,True
+A-2446e3,P002,ResourceFlow,Resource and Capacity Management,2024-04-28,22,1880.55,Active,Observed usage plus synthetic entitlement,True
+A-2446e3,P003,WorkSync,Collaborative Work Management,2024-06-21,27,1343.25,Active,Observed usage plus synthetic entitlement,True
+A-241e75,P001,PlanCore,Strategic Portfolio Planning,2024-10-10,3,38.0,Active,Observed usage plus synthetic entitlement,True
+A-241e75,P002,ResourceFlow,Resource and Capacity Management,2024-10-10,4,33.25,Active,Observed usage plus synthetic entitlement,True
+A-241e75,P003,WorkSync,Collaborative Work Management,2024-10-27,5,23.75,Active,Observed usage plus synthetic entitlement,True
+A-922109,P001,PlanCore,Strategic Portfolio Planning,2024-06-17,3,0.0,Active,Observed usage plus synthetic entitlement,True
+A-922109,P002,ResourceFlow,Resource and Capacity Management,2024-08-30,4,0.0,Active,Observed usage plus synthetic entitlement,True
+A-922109,P003,WorkSync,Collaborative Work Management,2024-05-23,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-ff3c73,P001,PlanCore,Strategic Portfolio Planning,2023-07-25,13,159.6,Active,Observed usage plus synthetic entitlement,True
+A-ff3c73,P002,ResourceFlow,Resource and Capacity Management,2023-05-18,17,139.65,Active,Observed usage plus synthetic entitlement,True
+A-ff3c73,P003,WorkSync,Collaborative Work Management,2023-02-23,21,99.75,Active,Observed usage plus synthetic entitlement,True
+A-8b0451,P001,PlanCore,Strategic Portfolio Planning,2024-10-16,25,3263.6,Active,Observed usage plus synthetic entitlement,True
+A-8b0451,P002,ResourceFlow,Resource and Capacity Management,2024-12-23,33,2855.65,Active,Synthetic entitlement,True
+A-8b0451,P003,WorkSync,Collaborative Work Management,2024-09-24,41,2039.75,Active,Observed usage plus synthetic entitlement,True
+A-331424,P001,PlanCore,Strategic Portfolio Planning,2024-07-08,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-331424,P002,ResourceFlow,Resource and Capacity Management,2023-12-21,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-331424,P003,WorkSync,Collaborative Work Management,2024-01-17,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-51ec1b,P001,PlanCore,Strategic Portfolio Planning,2024-05-19,10,1353.2,Active,Observed usage plus synthetic entitlement,True
+A-51ec1b,P002,ResourceFlow,Resource and Capacity Management,2024-01-29,14,1184.05,Active,Observed usage plus synthetic entitlement,True
+A-51ec1b,P003,WorkSync,Collaborative Work Management,2024-08-29,17,845.75,Active,Observed usage plus synthetic entitlement,True
+A-bcf664,P001,PlanCore,Strategic Portfolio Planning,2023-08-20,28,921.2,Active,Observed usage plus synthetic entitlement,True
+A-bcf664,P002,ResourceFlow,Resource and Capacity Management,2023-08-03,38,806.05,Active,Observed usage plus synthetic entitlement,True
+A-bcf664,P003,WorkSync,Collaborative Work Management,2023-06-03,47,575.75,Active,Observed usage plus synthetic entitlement,True
+A-90a8c8,P001,PlanCore,Strategic Portfolio Planning,2024-09-28,9,1194.0,Active,Synthetic entitlement,True
+A-90a8c8,P002,ResourceFlow,Resource and Capacity Management,2024-09-10,12,1044.75,Active,Observed usage plus synthetic entitlement,True
+A-90a8c8,P003,WorkSync,Collaborative Work Management,2024-09-06,15,746.25,Active,Observed usage plus synthetic entitlement,True
+A-86cdb4,P001,PlanCore,Strategic Portfolio Planning,2024-10-01,10,198.77,Active,Observed usage plus synthetic entitlement,True
+A-86cdb4,P003,WorkSync,Collaborative Work Management,2024-09-30,17,124.23,Active,Observed usage plus synthetic entitlement,True
+A-4bfa33,P002,ResourceFlow,Resource and Capacity Management,2024-12-07,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-dbc825,P001,PlanCore,Strategic Portfolio Planning,2024-03-07,11,144.4,Active,Observed usage plus synthetic entitlement,True
+A-dbc825,P002,ResourceFlow,Resource and Capacity Management,2024-05-10,15,126.35,Active,Observed usage plus synthetic entitlement,True
+A-dbc825,P003,WorkSync,Collaborative Work Management,2024-05-09,19,90.25,Active,Observed usage plus synthetic entitlement,True
+A-c70870,P001,PlanCore,Strategic Portfolio Planning,2024-11-13,102,13532.0,Active,Observed usage plus synthetic entitlement,True
+A-c70870,P002,ResourceFlow,Resource and Capacity Management,2024-11-22,136,11840.5,Active,Synthetic entitlement,True
+A-c70870,P003,WorkSync,Collaborative Work Management,2024-12-13,170,8457.5,Active,Synthetic entitlement,True
+A-7c4956,P001,PlanCore,Strategic Portfolio Planning,2023-12-16,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7c4956,P002,ResourceFlow,Resource and Capacity Management,2023-08-20,22,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7c4956,P003,WorkSync,Collaborative Work Management,2024-02-06,27,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0651a4,P001,PlanCore,Strategic Portfolio Planning,2024-12-28,39,5174.0,Active,Synthetic entitlement,True
+A-0651a4,P002,ResourceFlow,Resource and Capacity Management,2024-10-16,52,4527.25,Active,Observed usage plus synthetic entitlement,True
+A-0651a4,P003,WorkSync,Collaborative Work Management,2024-11-12,65,3233.75,Active,Synthetic entitlement,True
+A-3ce5b8,P001,PlanCore,Strategic Portfolio Planning,2024-01-19,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3ce5b8,P002,ResourceFlow,Resource and Capacity Management,2024-05-25,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3ce5b8,P003,WorkSync,Collaborative Work Management,2024-05-30,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bd4708,P001,PlanCore,Strategic Portfolio Planning,2024-10-06,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bd4708,P002,ResourceFlow,Resource and Capacity Management,2024-09-09,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bd4708,P003,WorkSync,Collaborative Work Management,2024-07-21,37,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-993085,P001,PlanCore,Strategic Portfolio Planning,2023-07-16,25,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-993085,P002,ResourceFlow,Resource and Capacity Management,2023-11-02,34,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-993085,P003,WorkSync,Collaborative Work Management,2023-10-24,42,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-92a3af,P001,PlanCore,Strategic Portfolio Planning,2024-08-15,15,490.0,Active,Observed usage plus synthetic entitlement,True
+A-92a3af,P002,ResourceFlow,Resource and Capacity Management,2024-08-19,20,428.75,Active,Observed usage plus synthetic entitlement,True
+A-92a3af,P003,WorkSync,Collaborative Work Management,2024-10-20,25,306.25,Active,Observed usage plus synthetic entitlement,True
+A-151c9a,P001,PlanCore,Strategic Portfolio Planning,2024-01-18,31,1019.2,Active,Observed usage plus synthetic entitlement,True
+A-151c9a,P002,ResourceFlow,Resource and Capacity Management,2023-09-16,42,891.8,Active,Observed usage plus synthetic entitlement,True
+A-151c9a,P003,WorkSync,Collaborative Work Management,2023-12-06,52,637.0,Active,Observed usage plus synthetic entitlement,True
+A-474ad4,P001,PlanCore,Strategic Portfolio Planning,2024-06-20,14,1910.4,Active,Observed usage plus synthetic entitlement,True
+A-474ad4,P002,ResourceFlow,Resource and Capacity Management,2024-04-07,19,1671.6,Active,Observed usage plus synthetic entitlement,True
+A-474ad4,P003,WorkSync,Collaborative Work Management,2024-04-04,24,1194.0,Active,Observed usage plus synthetic entitlement,True
+A-4ef964,P001,PlanCore,Strategic Portfolio Planning,2024-09-09,17,548.8,Active,Observed usage plus synthetic entitlement,True
+A-4ef964,P002,ResourceFlow,Resource and Capacity Management,2024-06-03,22,480.2,Active,Observed usage plus synthetic entitlement,True
+A-4ef964,P003,WorkSync,Collaborative Work Management,2024-07-24,28,343.0,Active,Observed usage plus synthetic entitlement,True
+A-fd9422,P001,PlanCore,Strategic Portfolio Planning,2024-09-11,35,1136.8,Active,Observed usage plus synthetic entitlement,True
+A-fd9422,P002,ResourceFlow,Resource and Capacity Management,2024-07-15,46,994.7,Active,Observed usage plus synthetic entitlement,True
+A-fd9422,P003,WorkSync,Collaborative Work Management,2024-08-08,58,710.5,Active,Observed usage plus synthetic entitlement,True
+A-0baac2,P001,PlanCore,Strategic Portfolio Planning,2024-09-05,8,0.0,Churned,Synthetic entitlement,True
+A-0baac2,P002,ResourceFlow,Resource and Capacity Management,2024-11-02,11,0.0,Churned,Synthetic entitlement,True
+A-0baac2,P003,WorkSync,Collaborative Work Management,2024-06-28,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bb1486,P001,PlanCore,Strategic Portfolio Planning,2024-11-21,40,1750.93,Active,Observed usage plus synthetic entitlement,True
+A-bb1486,P002,ResourceFlow,Resource and Capacity Management,2024-12-30,54,1532.07,Active,Synthetic entitlement,True
+A-560d27,P001,PlanCore,Strategic Portfolio Planning,2024-10-01,17,0.0,Active,Observed usage plus synthetic entitlement,True
+A-560d27,P002,ResourceFlow,Resource and Capacity Management,2024-10-03,23,0.0,Active,Observed usage plus synthetic entitlement,True
+A-560d27,P003,WorkSync,Collaborative Work Management,2024-06-14,29,0.0,Active,Observed usage plus synthetic entitlement,True
+A-0b0d6d,P001,PlanCore,Strategic Portfolio Planning,2024-12-31,11,542.77,Active,Synthetic entitlement,True
+A-0b0d6d,P003,WorkSync,Collaborative Work Management,2024-12-31,18,339.23,Active,Synthetic entitlement,True
+A-2789e3,P001,PlanCore,Strategic Portfolio Planning,2024-10-06,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-2789e3,P002,ResourceFlow,Resource and Capacity Management,2024-09-14,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-b07346,P001,PlanCore,Strategic Portfolio Planning,2024-12-31,31,0.0,Churned,Synthetic entitlement,True
+A-b07346,P002,ResourceFlow,Resource and Capacity Management,2024-12-10,41,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b07346,P003,WorkSync,Collaborative Work Management,2024-12-21,51,0.0,Churned,Synthetic entitlement,True
+A-902ef7,P003,WorkSync,Collaborative Work Management,2024-10-07,83,0.0,Churned,Synthetic entitlement,True
+A-20736a,P001,PlanCore,Strategic Portfolio Planning,2024-04-03,30,3980.0,Active,Observed usage plus synthetic entitlement,True
+A-20736a,P002,ResourceFlow,Resource and Capacity Management,2024-11-06,40,3482.5,Active,Observed usage plus synthetic entitlement,True
+A-20736a,P003,WorkSync,Collaborative Work Management,2024-03-28,50,2487.5,Active,Synthetic entitlement,True
+A-e4bf56,P001,PlanCore,Strategic Portfolio Planning,2024-12-14,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e4bf56,P002,ResourceFlow,Resource and Capacity Management,2024-11-13,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e4bf56,P003,WorkSync,Collaborative Work Management,2024-12-31,22,0.0,Churned,Synthetic entitlement,True
+A-cea1f0,P001,PlanCore,Strategic Portfolio Planning,2024-08-31,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-cea1f0,P002,ResourceFlow,Resource and Capacity Management,2024-05-16,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-cea1f0,P003,WorkSync,Collaborative Work Management,2024-12-06,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ef84cf,P001,PlanCore,Strategic Portfolio Planning,2024-06-28,5,60.8,Active,Observed usage plus synthetic entitlement,True
+A-ef84cf,P002,ResourceFlow,Resource and Capacity Management,2024-06-18,6,53.2,Active,Observed usage plus synthetic entitlement,True
+A-ef84cf,P003,WorkSync,Collaborative Work Management,2024-10-10,8,38.0,Active,Observed usage plus synthetic entitlement,True
+A-d49cc5,P001,PlanCore,Strategic Portfolio Planning,2024-04-12,30,506.67,Active,Observed usage plus synthetic entitlement,True
+A-d49cc5,P002,ResourceFlow,Resource and Capacity Management,2024-11-04,40,443.33,Active,Observed usage plus synthetic entitlement,True
+A-67be94,P001,PlanCore,Strategic Portfolio Planning,2023-12-05,16,509.6,Active,Observed usage plus synthetic entitlement,True
+A-67be94,P002,ResourceFlow,Resource and Capacity Management,2024-05-16,21,445.9,Active,Observed usage plus synthetic entitlement,True
+A-67be94,P003,WorkSync,Collaborative Work Management,2024-06-06,26,318.5,Active,Observed usage plus synthetic entitlement,True
+A-4e960a,P001,PlanCore,Strategic Portfolio Planning,2024-05-28,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4e960a,P002,ResourceFlow,Resource and Capacity Management,2024-08-28,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-4e960a,P003,WorkSync,Collaborative Work Management,2024-06-17,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c37cab,P001,PlanCore,Strategic Portfolio Planning,2024-07-29,14,174.8,Active,Observed usage plus synthetic entitlement,True
+A-c37cab,P002,ResourceFlow,Resource and Capacity Management,2024-07-29,18,152.95,Active,Observed usage plus synthetic entitlement,True
+A-c37cab,P003,WorkSync,Collaborative Work Management,2024-07-29,23,109.25,Active,Observed usage plus synthetic entitlement,True
+A-533452,P001,PlanCore,Strategic Portfolio Planning,2024-11-19,31,526.93,Active,Observed usage plus synthetic entitlement,True
+A-533452,P002,ResourceFlow,Resource and Capacity Management,2024-11-26,42,461.07,Active,Observed usage plus synthetic entitlement,True
+A-443b7c,P001,PlanCore,Strategic Portfolio Planning,2024-09-06,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-443b7c,P002,ResourceFlow,Resource and Capacity Management,2024-10-06,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-443b7c,P003,WorkSync,Collaborative Work Management,2024-09-22,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1f7acb,P001,PlanCore,Strategic Portfolio Planning,2024-03-20,38,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f7acb,P002,ResourceFlow,Resource and Capacity Management,2023-12-13,51,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f7acb,P003,WorkSync,Collaborative Work Management,2023-11-11,64,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f51f16,P001,PlanCore,Strategic Portfolio Planning,2024-06-17,1,15.2,Active,Observed usage plus synthetic entitlement,True
+A-f51f16,P002,ResourceFlow,Resource and Capacity Management,2024-03-20,2,13.3,Active,Observed usage plus synthetic entitlement,True
+A-f51f16,P003,WorkSync,Collaborative Work Management,2024-08-14,2,9.5,Active,Observed usage plus synthetic entitlement,True
+A-5a3eb9,P001,PlanCore,Strategic Portfolio Planning,2023-09-27,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5a3eb9,P002,ResourceFlow,Resource and Capacity Management,2023-10-10,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5a3eb9,P003,WorkSync,Collaborative Work Management,2023-10-08,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5f2961,P003,WorkSync,Collaborative Work Management,2024-12-30,16,304.0,Active,Synthetic entitlement,True
+A-417d2f,P001,PlanCore,Strategic Portfolio Planning,2023-07-16,20,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-417d2f,P002,ResourceFlow,Resource and Capacity Management,2024-06-16,26,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-417d2f,P003,WorkSync,Collaborative Work Management,2023-07-04,33,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e98302,P001,PlanCore,Strategic Portfolio Planning,2024-04-17,35,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e98302,P002,ResourceFlow,Resource and Capacity Management,2024-05-09,46,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e98302,P003,WorkSync,Collaborative Work Management,2024-05-29,58,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8bde0c,P001,PlanCore,Strategic Portfolio Planning,2024-12-18,7,955.2,Active,Synthetic entitlement,True
+A-8bde0c,P002,ResourceFlow,Resource and Capacity Management,2024-12-23,10,835.8,Active,Synthetic entitlement,True
+A-8bde0c,P003,WorkSync,Collaborative Work Management,2024-12-14,12,597.0,Active,Synthetic entitlement,True
+A-bcf87c,P001,PlanCore,Strategic Portfolio Planning,2024-07-04,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bcf87c,P002,ResourceFlow,Resource and Capacity Management,2024-06-27,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bcf87c,P003,WorkSync,Collaborative Work Management,2024-10-29,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-54ecc2,P001,PlanCore,Strategic Portfolio Planning,2023-09-18,17,2228.8,Active,Observed usage plus synthetic entitlement,True
+A-54ecc2,P002,ResourceFlow,Resource and Capacity Management,2023-10-04,22,1950.2,Active,Observed usage plus synthetic entitlement,True
+A-54ecc2,P003,WorkSync,Collaborative Work Management,2024-03-01,28,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-625d0b,P001,PlanCore,Strategic Portfolio Planning,2024-11-28,5,716.4,Active,Observed usage plus synthetic entitlement,True
+A-625d0b,P002,ResourceFlow,Resource and Capacity Management,2024-11-15,7,626.85,Active,Observed usage plus synthetic entitlement,True
+A-625d0b,P003,WorkSync,Collaborative Work Management,2024-10-12,9,447.75,Active,Observed usage plus synthetic entitlement,True
+A-fce879,P001,PlanCore,Strategic Portfolio Planning,2024-09-28,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b07b56,P001,PlanCore,Strategic Portfolio Planning,2024-11-08,15,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b07b56,P002,ResourceFlow,Resource and Capacity Management,2024-11-14,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b07b56,P003,WorkSync,Collaborative Work Management,2024-11-08,25,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-6da850,P001,PlanCore,Strategic Portfolio Planning,2024-02-28,4,45.6,Active,Observed usage plus synthetic entitlement,True
+A-6da850,P002,ResourceFlow,Resource and Capacity Management,2023-12-14,5,39.9,Active,Observed usage plus synthetic entitlement,True
+A-6da850,P003,WorkSync,Collaborative Work Management,2024-03-05,6,28.5,Active,Observed usage plus synthetic entitlement,True
+A-342303,P001,PlanCore,Strategic Portfolio Planning,2024-08-11,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-342303,P002,ResourceFlow,Resource and Capacity Management,2024-05-07,8,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e7a1e2,P001,PlanCore,Strategic Portfolio Planning,2024-06-23,26,3502.4,Active,Observed usage plus synthetic entitlement,True
+A-e7a1e2,P002,ResourceFlow,Resource and Capacity Management,2024-09-16,35,3064.6,Active,Observed usage plus synthetic entitlement,True
+A-e7a1e2,P003,WorkSync,Collaborative Work Management,2024-11-29,44,2189.0,Active,Observed usage plus synthetic entitlement,True
+A-f1f639,P001,PlanCore,Strategic Portfolio Planning,2024-09-17,5,716.4,Active,Observed usage plus synthetic entitlement,True
+A-f1f639,P002,ResourceFlow,Resource and Capacity Management,2023-07-31,7,626.85,Active,Observed usage plus synthetic entitlement,True
+A-f1f639,P003,WorkSync,Collaborative Work Management,2023-08-07,9,447.75,Active,Observed usage plus synthetic entitlement,True
+A-a865bd,P001,PlanCore,Strategic Portfolio Planning,2024-01-31,34,1097.6,Active,Observed usage plus synthetic entitlement,True
+A-a865bd,P002,ResourceFlow,Resource and Capacity Management,2024-07-01,45,960.4,Active,Observed usage plus synthetic entitlement,True
+A-a865bd,P003,WorkSync,Collaborative Work Management,2024-08-27,56,686.0,Active,Observed usage plus synthetic entitlement,True
+A-4e631b,P001,PlanCore,Strategic Portfolio Planning,2024-08-13,13,167.2,Active,Observed usage plus synthetic entitlement,True
+A-4e631b,P002,ResourceFlow,Resource and Capacity Management,2024-05-01,18,146.3,Active,Observed usage plus synthetic entitlement,True
+A-4e631b,P003,WorkSync,Collaborative Work Management,2024-05-12,22,104.5,Active,Observed usage plus synthetic entitlement,True
+A-7f6b86,P001,PlanCore,Strategic Portfolio Planning,2023-09-21,27,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7f6b86,P002,ResourceFlow,Resource and Capacity Management,2024-02-16,36,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7f6b86,P003,WorkSync,Collaborative Work Management,2024-07-07,45,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8adedc,P001,PlanCore,Strategic Portfolio Planning,2024-03-20,41,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8adedc,P002,ResourceFlow,Resource and Capacity Management,2024-06-09,54,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8adedc,P003,WorkSync,Collaborative Work Management,2024-03-19,68,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-2edab2,P001,PlanCore,Strategic Portfolio Planning,2023-11-17,10,333.2,Active,Observed usage plus synthetic entitlement,True
+A-2edab2,P002,ResourceFlow,Resource and Capacity Management,2024-03-08,14,291.55,Active,Observed usage plus synthetic entitlement,True
+A-2edab2,P003,WorkSync,Collaborative Work Management,2024-02-03,17,208.25,Active,Observed usage plus synthetic entitlement,True
+A-149a69,P003,WorkSync,Collaborative Work Management,2024-11-17,34,646.0,Active,Synthetic entitlement,True
+A-a6d261,P001,PlanCore,Strategic Portfolio Planning,2024-02-28,8,98.8,Active,Observed usage plus synthetic entitlement,True
+A-a6d261,P002,ResourceFlow,Resource and Capacity Management,2024-01-11,10,86.45,Active,Observed usage plus synthetic entitlement,True
+A-a6d261,P003,WorkSync,Collaborative Work Management,2024-02-12,13,61.75,Active,Observed usage plus synthetic entitlement,True
+A-443f6f,P001,PlanCore,Strategic Portfolio Planning,2024-12-07,11,496.53,Active,Observed usage plus synthetic entitlement,True
+A-443f6f,P002,ResourceFlow,Resource and Capacity Management,2024-12-15,15,434.47,Active,Observed usage plus synthetic entitlement,True
+A-202b67,P001,PlanCore,Strategic Portfolio Planning,2024-05-16,17,2308.4,Active,Observed usage plus synthetic entitlement,True
+A-202b67,P002,ResourceFlow,Resource and Capacity Management,2024-04-03,23,2019.85,Active,Observed usage plus synthetic entitlement,True
+A-202b67,P003,WorkSync,Collaborative Work Management,2024-04-27,29,1442.75,Active,Observed usage plus synthetic entitlement,True
+A-00bed1,P001,PlanCore,Strategic Portfolio Planning,2024-06-23,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-00bed1,P002,ResourceFlow,Resource and Capacity Management,2024-01-24,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-00bed1,P003,WorkSync,Collaborative Work Management,2024-02-16,28,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ffc04f,P001,PlanCore,Strategic Portfolio Planning,2024-08-25,8,98.8,Active,Observed usage plus synthetic entitlement,True
+A-ffc04f,P002,ResourceFlow,Resource and Capacity Management,2024-06-06,10,86.45,Active,Observed usage plus synthetic entitlement,True
+A-ffc04f,P003,WorkSync,Collaborative Work Management,2024-06-06,13,61.75,Active,Observed usage plus synthetic entitlement,True
+A-65c341,P001,PlanCore,Strategic Portfolio Planning,2024-03-02,23,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-65c341,P002,ResourceFlow,Resource and Capacity Management,2024-04-27,31,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-65c341,P003,WorkSync,Collaborative Work Management,2024-07-31,39,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-dcc2f0,P001,PlanCore,Strategic Portfolio Planning,2023-11-05,19,243.2,Active,Observed usage plus synthetic entitlement,True
+A-dcc2f0,P002,ResourceFlow,Resource and Capacity Management,2024-01-27,26,212.8,Active,Observed usage plus synthetic entitlement,True
+A-dcc2f0,P003,WorkSync,Collaborative Work Management,2023-12-20,32,152.0,Active,Observed usage plus synthetic entitlement,True
+A-ced9aa,P001,PlanCore,Strategic Portfolio Planning,2024-11-07,2,78.4,Active,Observed usage plus synthetic entitlement,True
+A-ced9aa,P002,ResourceFlow,Resource and Capacity Management,2024-11-24,2,68.6,Active,Synthetic entitlement,True
+A-3d957b,P001,PlanCore,Strategic Portfolio Planning,2024-06-13,8,1114.4,Active,Synthetic entitlement,True
+A-3d957b,P002,ResourceFlow,Resource and Capacity Management,2024-09-11,11,975.1,Active,Observed usage plus synthetic entitlement,True
+A-3d957b,P003,WorkSync,Collaborative Work Management,2024-08-02,14,696.5,Active,Synthetic entitlement,True
+A-89ee83,P001,PlanCore,Strategic Portfolio Planning,2024-10-04,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-89ee83,P002,ResourceFlow,Resource and Capacity Management,2024-12-08,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-89ee83,P003,WorkSync,Collaborative Work Management,2024-11-21,18,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-883b7d,P001,PlanCore,Strategic Portfolio Planning,2024-08-01,30,3980.0,Active,Observed usage plus synthetic entitlement,True
+A-883b7d,P002,ResourceFlow,Resource and Capacity Management,2024-04-24,40,3482.5,Active,Observed usage plus synthetic entitlement,True
+A-883b7d,P003,WorkSync,Collaborative Work Management,2024-03-31,50,2487.5,Active,Observed usage plus synthetic entitlement,True
+A-dcc3f1,P001,PlanCore,Strategic Portfolio Planning,2024-06-08,13,159.6,Active,Observed usage plus synthetic entitlement,True
+A-dcc3f1,P002,ResourceFlow,Resource and Capacity Management,2024-03-14,17,139.65,Active,Observed usage plus synthetic entitlement,True
+A-dcc3f1,P003,WorkSync,Collaborative Work Management,2024-06-07,21,99.75,Active,Observed usage plus synthetic entitlement,True
+A-c62e55,P001,PlanCore,Strategic Portfolio Planning,2024-10-21,8,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c62e55,P002,ResourceFlow,Resource and Capacity Management,2024-03-18,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c62e55,P003,WorkSync,Collaborative Work Management,2024-03-20,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e4144b,P001,PlanCore,Strategic Portfolio Planning,2024-11-10,25,3263.6,Active,Synthetic entitlement,True
+A-e4144b,P002,ResourceFlow,Resource and Capacity Management,2024-10-28,33,2855.65,Active,Synthetic entitlement,True
+A-e4144b,P003,WorkSync,Collaborative Work Management,2024-11-22,41,2039.75,Active,Observed usage plus synthetic entitlement,True
+A-e40f45,P001,PlanCore,Strategic Portfolio Planning,2024-08-22,13,159.6,Active,Observed usage plus synthetic entitlement,True
+A-e40f45,P002,ResourceFlow,Resource and Capacity Management,2024-06-03,17,139.65,Active,Observed usage plus synthetic entitlement,True
+A-e40f45,P003,WorkSync,Collaborative Work Management,2024-08-21,21,99.75,Active,Observed usage plus synthetic entitlement,True
+A-96215d,P001,PlanCore,Strategic Portfolio Planning,2024-08-08,6,301.54,Active,Observed usage plus synthetic entitlement,True
+A-96215d,P003,WorkSync,Collaborative Work Management,2024-10-26,10,188.46,Active,Observed usage plus synthetic entitlement,True
+A-2b9d3e,P001,PlanCore,Strategic Portfolio Planning,2024-01-22,1,159.2,Active,Synthetic entitlement,True
+A-2b9d3e,P002,ResourceFlow,Resource and Capacity Management,2024-10-02,2,139.3,Active,Observed usage plus synthetic entitlement,True
+A-2b9d3e,P003,WorkSync,Collaborative Work Management,2023-11-05,2,99.5,Active,Observed usage plus synthetic entitlement,True
+A-b7724f,P001,PlanCore,Strategic Portfolio Planning,2024-07-25,17,220.4,Active,Observed usage plus synthetic entitlement,True
+A-b7724f,P002,ResourceFlow,Resource and Capacity Management,2024-08-19,23,192.85,Active,Observed usage plus synthetic entitlement,True
+A-b7724f,P003,WorkSync,Collaborative Work Management,2024-06-27,29,137.75,Active,Observed usage plus synthetic entitlement,True
+A-310452,P001,PlanCore,Strategic Portfolio Planning,2024-12-31,5,171.0,Active,Synthetic entitlement,True
+A-eb1312,P002,ResourceFlow,Resource and Capacity Management,2024-10-22,20,277.08,Active,Observed usage plus synthetic entitlement,True
+A-eb1312,P003,WorkSync,Collaborative Work Management,2024-09-27,25,197.92,Active,Observed usage plus synthetic entitlement,True
+A-df1e44,P001,PlanCore,Strategic Portfolio Planning,2024-05-19,7,235.2,Active,Observed usage plus synthetic entitlement,True
+A-df1e44,P002,ResourceFlow,Resource and Capacity Management,2024-06-29,10,205.8,Active,Observed usage plus synthetic entitlement,True
+A-df1e44,P003,WorkSync,Collaborative Work Management,2024-06-18,12,147.0,Active,Observed usage plus synthetic entitlement,True
+A-6a7c9d,P001,PlanCore,Strategic Portfolio Planning,2024-11-23,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-6a7c9d,P002,ResourceFlow,Resource and Capacity Management,2024-11-25,21,0.0,Churned,Synthetic entitlement,True
+A-cbd1a3,P001,PlanCore,Strategic Portfolio Planning,2024-11-25,12,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-a8d89d,P001,PlanCore,Strategic Portfolio Planning,2024-04-12,10,129.2,Active,Observed usage plus synthetic entitlement,True
+A-a8d89d,P002,ResourceFlow,Resource and Capacity Management,2024-05-04,14,113.05,Active,Observed usage plus synthetic entitlement,True
+A-a8d89d,P003,WorkSync,Collaborative Work Management,2024-05-14,17,80.75,Active,Observed usage plus synthetic entitlement,True
+A-600734,P001,PlanCore,Strategic Portfolio Planning,2024-11-01,22,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-600734,P002,ResourceFlow,Resource and Capacity Management,2024-02-28,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-600734,P003,WorkSync,Collaborative Work Management,2024-02-05,36,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-86fc1d,P002,ResourceFlow,Resource and Capacity Management,2024-08-09,21,0.0,Active,Observed usage plus synthetic entitlement,True
+A-86fc1d,P003,WorkSync,Collaborative Work Management,2024-10-06,26,0.0,Active,Observed usage plus synthetic entitlement,True
+A-78f02b,P002,ResourceFlow,Resource and Capacity Management,2024-12-16,9,314.42,Active,Synthetic entitlement,True
+A-78f02b,P003,WorkSync,Collaborative Work Management,2024-12-14,11,224.58,Active,Synthetic entitlement,True
+A-acb7f7,P001,PlanCore,Strategic Portfolio Planning,2024-03-11,19,243.2,Active,Observed usage plus synthetic entitlement,True
+A-acb7f7,P002,ResourceFlow,Resource and Capacity Management,2024-02-14,26,212.8,Active,Observed usage plus synthetic entitlement,True
+A-acb7f7,P003,WorkSync,Collaborative Work Management,2024-01-31,32,152.0,Active,Observed usage plus synthetic entitlement,True
+A-712f1c,P001,PlanCore,Strategic Portfolio Planning,2024-07-26,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-712f1c,P002,ResourceFlow,Resource and Capacity Management,2024-03-10,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-712f1c,P003,WorkSync,Collaborative Work Management,2024-03-03,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-3793ee,P001,PlanCore,Strategic Portfolio Planning,2024-02-11,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3793ee,P002,ResourceFlow,Resource and Capacity Management,2024-06-08,39,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-3793ee,P003,WorkSync,Collaborative Work Management,2024-04-28,49,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9a532a,P001,PlanCore,Strategic Portfolio Planning,2024-08-24,7,875.6,Active,Observed usage plus synthetic entitlement,True
+A-9a532a,P002,ResourceFlow,Resource and Capacity Management,2024-10-05,9,766.15,Active,Synthetic entitlement,True
+A-9a532a,P003,WorkSync,Collaborative Work Management,2024-11-27,11,547.25,Active,Synthetic entitlement,True
+A-2ebb4b,P001,PlanCore,Strategic Portfolio Planning,2023-09-19,25,803.6,Active,Observed usage plus synthetic entitlement,True
+A-2ebb4b,P002,ResourceFlow,Resource and Capacity Management,2023-09-22,33,703.15,Active,Observed usage plus synthetic entitlement,True
+A-2ebb4b,P003,WorkSync,Collaborative Work Management,2023-08-01,41,502.25,Active,Observed usage plus synthetic entitlement,True
+A-6843f2,P001,PlanCore,Strategic Portfolio Planning,2024-12-21,13,633.23,Active,Synthetic entitlement,True
+A-6843f2,P003,WorkSync,Collaborative Work Management,2024-12-26,21,395.77,Active,Synthetic entitlement,True
+A-c9bb3e,P001,PlanCore,Strategic Portfolio Planning,2024-07-19,6,76.0,Active,Observed usage plus synthetic entitlement,True
+A-c9bb3e,P002,ResourceFlow,Resource and Capacity Management,2024-09-10,8,66.5,Active,Observed usage plus synthetic entitlement,True
+A-c9bb3e,P003,WorkSync,Collaborative Work Management,2024-04-16,10,47.5,Active,Observed usage plus synthetic entitlement,True
+A-4814a3,P001,PlanCore,Strategic Portfolio Planning,2024-10-08,52,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4814a3,P002,ResourceFlow,Resource and Capacity Management,2024-12-04,70,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4814a3,P003,WorkSync,Collaborative Work Management,2024-09-29,87,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b7b7b7,P001,PlanCore,Strategic Portfolio Planning,2024-08-06,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b7b7b7,P002,ResourceFlow,Resource and Capacity Management,2024-07-08,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b7b7b7,P003,WorkSync,Collaborative Work Management,2024-08-24,24,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ccc747,P001,PlanCore,Strategic Portfolio Planning,2024-11-12,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ccc747,P002,ResourceFlow,Resource and Capacity Management,2024-08-08,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ccc747,P003,WorkSync,Collaborative Work Management,2024-08-25,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bb3bd4,P002,ResourceFlow,Resource and Capacity Management,2024-08-03,18,254.92,Active,Observed usage plus synthetic entitlement,True
+A-bb3bd4,P003,WorkSync,Collaborative Work Management,2024-05-13,23,182.08,Active,Observed usage plus synthetic entitlement,True
+A-09316c,P001,PlanCore,Strategic Portfolio Planning,2024-10-10,42,5572.0,Active,Observed usage plus synthetic entitlement,True
+A-09316c,P002,ResourceFlow,Resource and Capacity Management,2024-10-21,56,4875.5,Active,Observed usage plus synthetic entitlement,True
+A-09316c,P003,WorkSync,Collaborative Work Management,2024-11-24,70,3482.5,Active,Observed usage plus synthetic entitlement,True
+A-96bbc6,P001,PlanCore,Strategic Portfolio Planning,2024-10-16,23,296.4,Active,Observed usage plus synthetic entitlement,True
+A-96bbc6,P002,ResourceFlow,Resource and Capacity Management,2024-08-21,31,259.35,Active,Observed usage plus synthetic entitlement,True
+A-96bbc6,P003,WorkSync,Collaborative Work Management,2024-07-31,39,185.25,Active,Observed usage plus synthetic entitlement,True
+A-bc4d48,P001,PlanCore,Strategic Portfolio Planning,2024-08-05,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b30291,P001,PlanCore,Strategic Portfolio Planning,2024-10-20,3,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b30291,P002,ResourceFlow,Resource and Capacity Management,2024-09-28,4,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b30291,P003,WorkSync,Collaborative Work Management,2024-06-10,5,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cdf020,P001,PlanCore,Strategic Portfolio Planning,2024-03-18,26,862.4,Active,Observed usage plus synthetic entitlement,True
+A-cdf020,P002,ResourceFlow,Resource and Capacity Management,2024-02-09,35,754.6,Active,Observed usage plus synthetic entitlement,True
+A-cdf020,P003,WorkSync,Collaborative Work Management,2024-02-03,44,539.0,Active,Observed usage plus synthetic entitlement,True
+A-e6afc1,P001,PlanCore,Strategic Portfolio Planning,2023-05-20,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-e6afc1,P002,ResourceFlow,Resource and Capacity Management,2023-10-19,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-e6afc1,P003,WorkSync,Collaborative Work Management,2023-07-26,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-e3bd71,P001,PlanCore,Strategic Portfolio Planning,2024-01-20,19,607.6,Active,Observed usage plus synthetic entitlement,True
+A-e3bd71,P002,ResourceFlow,Resource and Capacity Management,2023-07-26,25,531.65,Active,Observed usage plus synthetic entitlement,True
+A-e3bd71,P003,WorkSync,Collaborative Work Management,2023-06-01,31,379.75,Active,Observed usage plus synthetic entitlement,True
+A-b179bf,P001,PlanCore,Strategic Portfolio Planning,2024-11-20,26,0.0,Active,Synthetic entitlement,True
+A-b179bf,P003,WorkSync,Collaborative Work Management,2024-11-04,43,0.0,Active,Observed usage plus synthetic entitlement,True
+A-098560,P001,PlanCore,Strategic Portfolio Planning,2024-04-17,2,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-098560,P002,ResourceFlow,Resource and Capacity Management,2024-08-20,3,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-098560,P003,WorkSync,Collaborative Work Management,2024-08-01,4,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-82861f,P001,PlanCore,Strategic Portfolio Planning,2024-05-22,25,3263.6,Active,Observed usage plus synthetic entitlement,True
+A-82861f,P002,ResourceFlow,Resource and Capacity Management,2024-05-26,33,2855.65,Active,Observed usage plus synthetic entitlement,True
+A-82861f,P003,WorkSync,Collaborative Work Management,2024-07-06,41,2039.75,Active,Observed usage plus synthetic entitlement,True
+A-94c3cd,P001,PlanCore,Strategic Portfolio Planning,2024-11-16,19,2547.2,Active,Observed usage plus synthetic entitlement,True
+A-94c3cd,P002,ResourceFlow,Resource and Capacity Management,2024-09-07,26,2228.8,Active,Observed usage plus synthetic entitlement,True
+A-94c3cd,P003,WorkSync,Collaborative Work Management,2024-03-17,32,1592.0,Active,Observed usage plus synthetic entitlement,True
+A-a33200,P001,PlanCore,Strategic Portfolio Planning,2024-10-30,17,220.4,Active,Observed usage plus synthetic entitlement,True
+A-a33200,P002,ResourceFlow,Resource and Capacity Management,2024-09-15,23,192.85,Active,Observed usage plus synthetic entitlement,True
+A-a33200,P003,WorkSync,Collaborative Work Management,2024-10-21,29,137.75,Active,Observed usage plus synthetic entitlement,True
+A-034368,P001,PlanCore,Strategic Portfolio Planning,2024-10-02,14,1830.8,Active,Observed usage plus synthetic entitlement,True
+A-034368,P002,ResourceFlow,Resource and Capacity Management,2024-09-20,18,1601.95,Active,Observed usage plus synthetic entitlement,True
+A-034368,P003,WorkSync,Collaborative Work Management,2024-09-12,23,1144.25,Active,Observed usage plus synthetic entitlement,True
+A-b54c01,P003,WorkSync,Collaborative Work Management,2024-12-02,29,551.0,Active,Synthetic entitlement,True
+A-d82ef9,P001,PlanCore,Strategic Portfolio Planning,2024-09-09,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d82ef9,P002,ResourceFlow,Resource and Capacity Management,2024-07-02,21,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d82ef9,P003,WorkSync,Collaborative Work Management,2024-07-16,26,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-bb2f49,P001,PlanCore,Strategic Portfolio Planning,2023-07-30,17,548.8,Active,Observed usage plus synthetic entitlement,True
+A-bb2f49,P002,ResourceFlow,Resource and Capacity Management,2023-08-17,22,480.2,Active,Observed usage plus synthetic entitlement,True
+A-bb2f49,P003,WorkSync,Collaborative Work Management,2024-01-19,28,343.0,Active,Observed usage plus synthetic entitlement,True
+A-1f559b,P001,PlanCore,Strategic Portfolio Planning,2024-07-10,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f559b,P002,ResourceFlow,Resource and Capacity Management,2024-04-22,8,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1f559b,P003,WorkSync,Collaborative Work Management,2023-11-13,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5a215a,P001,PlanCore,Strategic Portfolio Planning,2024-05-08,52,1705.2,Active,Observed usage plus synthetic entitlement,True
+A-5a215a,P002,ResourceFlow,Resource and Capacity Management,2024-01-28,70,1492.05,Active,Observed usage plus synthetic entitlement,True
+A-5a215a,P003,WorkSync,Collaborative Work Management,2024-04-17,87,1065.75,Active,Observed usage plus synthetic entitlement,True
+A-3f9cc0,P001,PlanCore,Strategic Portfolio Planning,2024-06-08,18,2388.0,Active,Observed usage plus synthetic entitlement,True
+A-3f9cc0,P002,ResourceFlow,Resource and Capacity Management,2024-07-17,24,2089.5,Active,Observed usage plus synthetic entitlement,True
+A-3f9cc0,P003,WorkSync,Collaborative Work Management,2024-06-03,30,1492.5,Active,Observed usage plus synthetic entitlement,True
+A-f9cc74,P001,PlanCore,Strategic Portfolio Planning,2024-12-12,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f9cc74,P002,ResourceFlow,Resource and Capacity Management,2024-12-06,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ed510f,P001,PlanCore,Strategic Portfolio Planning,2023-12-19,25,823.2,Active,Observed usage plus synthetic entitlement,True
+A-ed510f,P002,ResourceFlow,Resource and Capacity Management,2024-04-22,34,720.3,Active,Observed usage plus synthetic entitlement,True
+A-ed510f,P003,WorkSync,Collaborative Work Management,2023-01-21,42,514.5,Active,Observed usage plus synthetic entitlement,True
+A-5c9849,P001,PlanCore,Strategic Portfolio Planning,2024-11-15,11,572.92,Active,Observed usage plus synthetic entitlement,True
+A-5c9849,P003,WorkSync,Collaborative Work Management,2024-11-14,19,358.08,Active,Synthetic entitlement,True
+A-a7bd4b,P001,PlanCore,Strategic Portfolio Planning,2023-08-21,11,136.8,Active,Observed usage plus synthetic entitlement,True
+A-a7bd4b,P002,ResourceFlow,Resource and Capacity Management,2024-02-13,14,119.7,Active,Observed usage plus synthetic entitlement,True
+A-a7bd4b,P003,WorkSync,Collaborative Work Management,2023-05-25,18,85.5,Active,Observed usage plus synthetic entitlement,True
+A-d4ac0e,P001,PlanCore,Strategic Portfolio Planning,2024-08-24,11,352.8,Active,Observed usage plus synthetic entitlement,True
+A-d4ac0e,P002,ResourceFlow,Resource and Capacity Management,2024-09-30,14,308.7,Active,Observed usage plus synthetic entitlement,True
+A-d4ac0e,P003,WorkSync,Collaborative Work Management,2024-05-05,18,220.5,Active,Observed usage plus synthetic entitlement,True
+A-ffdfd5,P001,PlanCore,Strategic Portfolio Planning,2024-07-12,2,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ffdfd5,P002,ResourceFlow,Resource and Capacity Management,2024-05-03,2,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0dbdc6,P001,PlanCore,Strategic Portfolio Planning,2023-08-15,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0dbdc6,P002,ResourceFlow,Resource and Capacity Management,2024-01-01,38,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0dbdc6,P003,WorkSync,Collaborative Work Management,2023-10-29,47,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7cfe77,P001,PlanCore,Strategic Portfolio Planning,2024-07-17,41,524.4,Active,Observed usage plus synthetic entitlement,True
+A-7cfe77,P002,ResourceFlow,Resource and Capacity Management,2024-08-30,55,458.85,Active,Observed usage plus synthetic entitlement,True
+A-7cfe77,P003,WorkSync,Collaborative Work Management,2024-12-29,69,327.75,Active,Observed usage plus synthetic entitlement,True
+A-1f0636,P001,PlanCore,Strategic Portfolio Planning,2024-08-21,63,8358.0,Active,Observed usage plus synthetic entitlement,True
+A-1f0636,P002,ResourceFlow,Resource and Capacity Management,2024-03-03,84,7313.25,Active,Observed usage plus synthetic entitlement,True
+A-1f0636,P003,WorkSync,Collaborative Work Management,2024-02-27,105,5223.75,Active,Observed usage plus synthetic entitlement,True
+A-40de06,P001,PlanCore,Strategic Portfolio Planning,2023-05-16,17,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-40de06,P002,ResourceFlow,Resource and Capacity Management,2023-09-01,22,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-40de06,P003,WorkSync,Collaborative Work Management,2023-08-04,28,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-cb5333,P001,PlanCore,Strategic Portfolio Planning,2024-06-01,20,646.8,Active,Observed usage plus synthetic entitlement,True
+A-cb5333,P002,ResourceFlow,Resource and Capacity Management,2024-07-05,26,565.95,Active,Observed usage plus synthetic entitlement,True
+A-cb5333,P003,WorkSync,Collaborative Work Management,2024-08-11,33,404.25,Active,Observed usage plus synthetic entitlement,True
+A-309e54,P003,WorkSync,Collaborative Work Management,2024-12-10,15,285.0,Active,Synthetic entitlement,True
+A-6e7827,P001,PlanCore,Strategic Portfolio Planning,2024-02-20,10,333.2,Active,Observed usage plus synthetic entitlement,True
+A-6e7827,P002,ResourceFlow,Resource and Capacity Management,2024-06-06,14,291.55,Active,Observed usage plus synthetic entitlement,True
+A-6e7827,P003,WorkSync,Collaborative Work Management,2023-08-29,17,208.25,Active,Observed usage plus synthetic entitlement,True
+A-50bb9f,P001,PlanCore,Strategic Portfolio Planning,2024-10-20,32,1411.2,Active,Observed usage plus synthetic entitlement,True
+A-50bb9f,P002,ResourceFlow,Resource and Capacity Management,2024-10-04,43,1234.8,Active,Synthetic entitlement,True
+A-5fe118,P003,WorkSync,Collaborative Work Management,2024-11-07,39,0.0,Active,Observed usage plus synthetic entitlement,True
+A-5247b3,P001,PlanCore,Strategic Portfolio Planning,2024-05-20,44,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5247b3,P002,ResourceFlow,Resource and Capacity Management,2024-07-05,59,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5247b3,P003,WorkSync,Collaborative Work Management,2024-07-20,74,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f44180,P001,PlanCore,Strategic Portfolio Planning,2023-10-03,6,0.0,Active,Observed usage plus synthetic entitlement,True
+A-f44180,P002,ResourceFlow,Resource and Capacity Management,2023-09-02,8,0.0,Active,Observed usage plus synthetic entitlement,True
+A-f44180,P003,WorkSync,Collaborative Work Management,2024-01-17,10,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c16cf7,P001,PlanCore,Strategic Portfolio Planning,2024-12-11,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c16cf7,P003,WorkSync,Collaborative Work Management,2024-11-07,35,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d42431,P001,PlanCore,Strategic Portfolio Planning,2024-10-05,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d42431,P002,ResourceFlow,Resource and Capacity Management,2024-08-02,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-6965e1,P001,PlanCore,Strategic Portfolio Planning,2024-11-25,8,247.0,Active,Observed usage plus synthetic entitlement,True
+A-0354fe,P001,PlanCore,Strategic Portfolio Planning,2024-11-06,20,2706.4,Active,Observed usage plus synthetic entitlement,True
+A-0354fe,P002,ResourceFlow,Resource and Capacity Management,2024-11-17,27,2368.1,Active,Observed usage plus synthetic entitlement,True
+A-0354fe,P003,WorkSync,Collaborative Work Management,2024-12-07,34,1691.5,Active,Observed usage plus synthetic entitlement,True
+A-0a62f5,P002,ResourceFlow,Resource and Capacity Management,2024-10-11,20,475.0,Active,Observed usage plus synthetic entitlement,True
+A-f5641b,P001,PlanCore,Strategic Portfolio Planning,2024-05-23,27,3582.0,Active,Observed usage plus synthetic entitlement,True
+A-f5641b,P002,ResourceFlow,Resource and Capacity Management,2024-03-30,36,3134.25,Active,Observed usage plus synthetic entitlement,True
+A-f5641b,P003,WorkSync,Collaborative Work Management,2024-10-27,45,2238.75,Active,Observed usage plus synthetic entitlement,True
+A-b44e3e,P001,PlanCore,Strategic Portfolio Planning,2024-05-05,24,3184.0,Active,Observed usage plus synthetic entitlement,True
+A-b44e3e,P002,ResourceFlow,Resource and Capacity Management,2024-08-07,32,2786.0,Active,Observed usage plus synthetic entitlement,True
+A-b44e3e,P003,WorkSync,Collaborative Work Management,2024-06-07,40,1990.0,Active,Observed usage plus synthetic entitlement,True
+A-3b37d9,P001,PlanCore,Strategic Portfolio Planning,2023-08-08,14,1830.8,Active,Observed usage plus synthetic entitlement,True
+A-3b37d9,P002,ResourceFlow,Resource and Capacity Management,2023-08-11,18,1601.95,Active,Observed usage plus synthetic entitlement,True
+A-3b37d9,P003,WorkSync,Collaborative Work Management,2023-08-02,23,1144.25,Active,Observed usage plus synthetic entitlement,True
+A-54d94a,P001,PlanCore,Strategic Portfolio Planning,2024-02-09,16,205.2,Active,Observed usage plus synthetic entitlement,True
+A-54d94a,P002,ResourceFlow,Resource and Capacity Management,2024-02-26,22,179.55,Active,Observed usage plus synthetic entitlement,True
+A-54d94a,P003,WorkSync,Collaborative Work Management,2024-01-13,27,128.25,Active,Observed usage plus synthetic entitlement,True
+A-7f29a7,P002,ResourceFlow,Resource and Capacity Management,2024-10-06,33,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7f29a7,P003,WorkSync,Collaborative Work Management,2024-09-18,41,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-089363,P001,PlanCore,Strategic Portfolio Planning,2023-06-22,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-089363,P002,ResourceFlow,Resource and Capacity Management,2023-08-18,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-089363,P003,WorkSync,Collaborative Work Management,2024-04-17,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-524364,P003,WorkSync,Collaborative Work Management,2024-12-31,12,228.0,Active,Synthetic entitlement,True
+A-855a48,P001,PlanCore,Strategic Portfolio Planning,2024-03-09,36,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-855a48,P002,ResourceFlow,Resource and Capacity Management,2024-02-25,48,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-756192,P001,PlanCore,Strategic Portfolio Planning,2023-11-17,23,744.8,Active,Observed usage plus synthetic entitlement,True
+A-756192,P002,ResourceFlow,Resource and Capacity Management,2023-11-25,30,651.7,Active,Observed usage plus synthetic entitlement,True
+A-756192,P003,WorkSync,Collaborative Work Management,2023-12-11,38,465.5,Active,Observed usage plus synthetic entitlement,True
+A-49b828,P001,PlanCore,Strategic Portfolio Planning,2023-10-01,12,1592.0,Active,Observed usage plus synthetic entitlement,True
+A-49b828,P002,ResourceFlow,Resource and Capacity Management,2023-08-25,16,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-49b828,P003,WorkSync,Collaborative Work Management,2023-09-27,20,995.0,Active,Observed usage plus synthetic entitlement,True
+A-c7ffc2,P001,PlanCore,Strategic Portfolio Planning,2023-07-22,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c7ffc2,P002,ResourceFlow,Resource and Capacity Management,2024-01-13,39,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c7ffc2,P003,WorkSync,Collaborative Work Management,2023-12-10,49,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-751c58,P001,PlanCore,Strategic Portfolio Planning,2024-10-25,43,539.6,Active,Observed usage plus synthetic entitlement,True
+A-751c58,P002,ResourceFlow,Resource and Capacity Management,2024-09-02,57,472.15,Active,Observed usage plus synthetic entitlement,True
+A-751c58,P003,WorkSync,Collaborative Work Management,2024-10-09,71,337.25,Active,Observed usage plus synthetic entitlement,True
+A-72799b,P001,PlanCore,Strategic Portfolio Planning,2024-04-27,37,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-72799b,P002,ResourceFlow,Resource and Capacity Management,2023-11-28,49,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-72799b,P003,WorkSync,Collaborative Work Management,2024-01-31,61,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-812c5b,P001,PlanCore,Strategic Portfolio Planning,2024-09-01,33,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-812c5b,P002,ResourceFlow,Resource and Capacity Management,2024-02-26,44,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-812c5b,P003,WorkSync,Collaborative Work Management,2024-05-09,55,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-69b156,P001,PlanCore,Strategic Portfolio Planning,2023-12-18,5,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-69b156,P002,ResourceFlow,Resource and Capacity Management,2024-05-27,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-69b156,P003,WorkSync,Collaborative Work Management,2024-03-02,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-075038,P001,PlanCore,Strategic Portfolio Planning,2024-02-13,25,319.2,Active,Observed usage plus synthetic entitlement,True
+A-075038,P002,ResourceFlow,Resource and Capacity Management,2023-09-16,34,279.3,Active,Observed usage plus synthetic entitlement,True
+A-075038,P003,WorkSync,Collaborative Work Management,2024-02-18,42,199.5,Active,Observed usage plus synthetic entitlement,True
+A-940b8b,P001,PlanCore,Strategic Portfolio Planning,2024-09-06,4,0.0,Active,Observed usage plus synthetic entitlement,True
+A-940b8b,P002,ResourceFlow,Resource and Capacity Management,2024-09-06,6,0.0,Active,Observed usage plus synthetic entitlement,True
+A-940b8b,P003,WorkSync,Collaborative Work Management,2024-06-01,7,0.0,Active,Synthetic entitlement,True
+A-2d1036,P001,PlanCore,Strategic Portfolio Planning,2024-08-23,41,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-2d1036,P002,ResourceFlow,Resource and Capacity Management,2024-09-11,55,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-2d1036,P003,WorkSync,Collaborative Work Management,2024-06-14,69,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0f6450,P003,WorkSync,Collaborative Work Management,2024-12-29,28,0.0,Trial,Synthetic entitlement,True
+A-9affe6,P001,PlanCore,Strategic Portfolio Planning,2023-05-21,14,450.8,Active,Observed usage plus synthetic entitlement,True
+A-9affe6,P002,ResourceFlow,Resource and Capacity Management,2023-03-31,18,394.45,Active,Observed usage plus synthetic entitlement,True
+A-9affe6,P003,WorkSync,Collaborative Work Management,2023-12-31,23,281.75,Active,Observed usage plus synthetic entitlement,True
+A-80eeb6,P001,PlanCore,Strategic Portfolio Planning,2024-03-14,13,1751.2,Active,Observed usage plus synthetic entitlement,True
+A-80eeb6,P002,ResourceFlow,Resource and Capacity Management,2023-12-27,18,1532.3,Active,Observed usage plus synthetic entitlement,True
+A-80eeb6,P003,WorkSync,Collaborative Work Management,2023-11-14,22,1094.5,Active,Observed usage plus synthetic entitlement,True
+A-d4e0d4,P001,PlanCore,Strategic Portfolio Planning,2024-10-30,70,9313.2,Active,Synthetic entitlement,True
+A-d4e0d4,P002,ResourceFlow,Resource and Capacity Management,2024-10-18,94,8149.05,Active,Observed usage plus synthetic entitlement,True
+A-d4e0d4,P003,WorkSync,Collaborative Work Management,2024-11-26,117,5820.75,Active,Synthetic entitlement,True
+A-c7e58b,P001,PlanCore,Strategic Portfolio Planning,2023-09-07,10,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c7e58b,P002,ResourceFlow,Resource and Capacity Management,2023-07-21,13,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c7e58b,P003,WorkSync,Collaborative Work Management,2024-04-27,16,0.0,Active,Observed usage plus synthetic entitlement,True
+A-016043,P002,ResourceFlow,Resource and Capacity Management,2024-11-13,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bbe56f,P001,PlanCore,Strategic Portfolio Planning,2023-08-31,13,167.2,Active,Observed usage plus synthetic entitlement,True
+A-bbe56f,P002,ResourceFlow,Resource and Capacity Management,2023-09-30,18,146.3,Active,Observed usage plus synthetic entitlement,True
+A-bbe56f,P003,WorkSync,Collaborative Work Management,2023-10-14,22,104.5,Active,Observed usage plus synthetic entitlement,True
+A-7c5768,P001,PlanCore,Strategic Portfolio Planning,2024-03-12,16,0.0,Active,Observed usage plus synthetic entitlement,True
+A-7c5768,P002,ResourceFlow,Resource and Capacity Management,2024-09-21,21,0.0,Active,Observed usage plus synthetic entitlement,True
+A-7c5768,P003,WorkSync,Collaborative Work Management,2024-06-16,26,0.0,Active,Observed usage plus synthetic entitlement,True
+A-751bd4,P001,PlanCore,Strategic Portfolio Planning,2024-10-06,21,0.0,Active,Observed usage plus synthetic entitlement,True
+A-751bd4,P003,WorkSync,Collaborative Work Management,2024-11-13,35,0.0,Active,Synthetic entitlement,True
+A-4e0e85,P001,PlanCore,Strategic Portfolio Planning,2024-06-13,23,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4e0e85,P002,ResourceFlow,Resource and Capacity Management,2024-08-12,31,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4e0e85,P003,WorkSync,Collaborative Work Management,2024-10-05,39,0.0,Active,Observed usage plus synthetic entitlement,True
+A-ad3abd,P001,PlanCore,Strategic Portfolio Planning,2024-01-25,26,862.4,Active,Observed usage plus synthetic entitlement,True
+A-ad3abd,P002,ResourceFlow,Resource and Capacity Management,2024-04-12,35,754.6,Active,Observed usage plus synthetic entitlement,True
+A-ad3abd,P003,WorkSync,Collaborative Work Management,2023-05-05,44,539.0,Active,Observed usage plus synthetic entitlement,True
+A-e19ff6,P001,PlanCore,Strategic Portfolio Planning,2024-10-07,16,509.6,Active,Observed usage plus synthetic entitlement,True
+A-e19ff6,P002,ResourceFlow,Resource and Capacity Management,2024-02-17,21,445.9,Active,Observed usage plus synthetic entitlement,True
+A-e19ff6,P003,WorkSync,Collaborative Work Management,2024-05-14,26,318.5,Active,Observed usage plus synthetic entitlement,True
+A-7920cc,P001,PlanCore,Strategic Portfolio Planning,2023-11-23,41,5492.4,Active,Observed usage plus synthetic entitlement,True
+A-7920cc,P002,ResourceFlow,Resource and Capacity Management,2024-08-10,55,4805.85,Active,Observed usage plus synthetic entitlement,True
+A-7920cc,P003,WorkSync,Collaborative Work Management,2024-02-02,69,3432.75,Active,Observed usage plus synthetic entitlement,True
+A-5a92e7,P001,PlanCore,Strategic Portfolio Planning,2024-10-25,5,0.0,Active,Observed usage plus synthetic entitlement,True
+A-5a92e7,P002,ResourceFlow,Resource and Capacity Management,2024-09-15,7,0.0,Active,Observed usage plus synthetic entitlement,True
+A-5a92e7,P003,WorkSync,Collaborative Work Management,2024-06-11,9,0.0,Active,Observed usage plus synthetic entitlement,True
+A-fdfc91,P001,PlanCore,Strategic Portfolio Planning,2023-11-29,67,843.6,Active,Observed usage plus synthetic entitlement,True
+A-fdfc91,P002,ResourceFlow,Resource and Capacity Management,2024-04-17,89,738.15,Active,Observed usage plus synthetic entitlement,True
+A-fdfc91,P003,WorkSync,Collaborative Work Management,2023-08-03,111,527.25,Active,Observed usage plus synthetic entitlement,True
+A-1e50e0,P001,PlanCore,Strategic Portfolio Planning,2023-06-27,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1e50e0,P002,ResourceFlow,Resource and Capacity Management,2023-08-24,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1e1b80,P001,PlanCore,Strategic Portfolio Planning,2024-01-16,30,380.0,Active,Observed usage plus synthetic entitlement,True
+A-1e1b80,P002,ResourceFlow,Resource and Capacity Management,2023-10-28,40,332.5,Active,Observed usage plus synthetic entitlement,True
+A-1e1b80,P003,WorkSync,Collaborative Work Management,2023-12-15,50,237.5,Active,Observed usage plus synthetic entitlement,True
+A-659280,P001,PlanCore,Strategic Portfolio Planning,2023-11-22,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-659280,P002,ResourceFlow,Resource and Capacity Management,2024-01-22,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-659280,P003,WorkSync,Collaborative Work Management,2024-02-13,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f6b2fb,P001,PlanCore,Strategic Portfolio Planning,2024-07-12,14,174.8,Active,Observed usage plus synthetic entitlement,True
+A-f6b2fb,P002,ResourceFlow,Resource and Capacity Management,2024-08-14,18,152.95,Active,Observed usage plus synthetic entitlement,True
+A-f6b2fb,P003,WorkSync,Collaborative Work Management,2024-07-16,23,109.25,Active,Observed usage plus synthetic entitlement,True
+A-cb6cc6,P001,PlanCore,Strategic Portfolio Planning,2023-08-14,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cb6cc6,P002,ResourceFlow,Resource and Capacity Management,2023-12-08,20,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cb6cc6,P003,WorkSync,Collaborative Work Management,2024-04-21,25,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d62e02,P001,PlanCore,Strategic Portfolio Planning,2024-11-03,4,477.6,Active,Observed usage plus synthetic entitlement,True
+A-d62e02,P002,ResourceFlow,Resource and Capacity Management,2024-10-11,5,417.9,Active,Observed usage plus synthetic entitlement,True
+A-d62e02,P003,WorkSync,Collaborative Work Management,2024-12-27,6,298.5,Active,Synthetic entitlement,True
+A-d535f6,P002,ResourceFlow,Resource and Capacity Management,2024-11-22,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d535f6,P003,WorkSync,Collaborative Work Management,2024-11-02,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-39868b,P001,PlanCore,Strategic Portfolio Planning,2024-05-25,10,0.0,Active,Observed usage plus synthetic entitlement,True
+A-39868b,P002,ResourceFlow,Resource and Capacity Management,2024-08-06,14,0.0,Active,Observed usage plus synthetic entitlement,True
+A-39868b,P003,WorkSync,Collaborative Work Management,2024-08-18,17,0.0,Active,Observed usage plus synthetic entitlement,True
+A-3cc791,P001,PlanCore,Strategic Portfolio Planning,2024-05-21,22,705.6,Active,Observed usage plus synthetic entitlement,True
+A-3cc791,P002,ResourceFlow,Resource and Capacity Management,2024-05-23,29,617.4,Active,Observed usage plus synthetic entitlement,True
+A-3cc791,P003,WorkSync,Collaborative Work Management,2024-05-14,36,441.0,Active,Observed usage plus synthetic entitlement,True
+A-337bc1,P001,PlanCore,Strategic Portfolio Planning,2024-01-13,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-337bc1,P002,ResourceFlow,Resource and Capacity Management,2024-02-19,24,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-337bc1,P003,WorkSync,Collaborative Work Management,2024-05-16,30,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-58b9ff,P001,PlanCore,Strategic Portfolio Planning,2024-07-25,20,646.8,Active,Observed usage plus synthetic entitlement,True
+A-58b9ff,P002,ResourceFlow,Resource and Capacity Management,2024-09-21,26,565.95,Active,Observed usage plus synthetic entitlement,True
+A-58b9ff,P003,WorkSync,Collaborative Work Management,2024-08-16,33,404.25,Active,Observed usage plus synthetic entitlement,True
+A-bf7919,P001,PlanCore,Strategic Portfolio Planning,2024-12-29,7,0.0,Active,Synthetic entitlement,True
+A-bf7919,P002,ResourceFlow,Resource and Capacity Management,2024-12-12,9,0.0,Active,Synthetic entitlement,True
+A-bf7919,P003,WorkSync,Collaborative Work Management,2024-12-25,11,0.0,Active,Synthetic entitlement,True
+A-1d5444,P001,PlanCore,Strategic Portfolio Planning,2024-04-11,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1d5444,P002,ResourceFlow,Resource and Capacity Management,2024-04-05,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-1d5444,P003,WorkSync,Collaborative Work Management,2024-08-16,24,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0f3e88,P001,PlanCore,Strategic Portfolio Planning,2024-02-09,4,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0f3e88,P002,ResourceFlow,Resource and Capacity Management,2023-10-12,6,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0f3e88,P003,WorkSync,Collaborative Work Management,2024-02-04,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-7641d3,P001,PlanCore,Strategic Portfolio Planning,2023-03-26,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7641d3,P002,ResourceFlow,Resource and Capacity Management,2023-09-02,8,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-7641d3,P003,WorkSync,Collaborative Work Management,2023-04-23,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cd458b,P001,PlanCore,Strategic Portfolio Planning,2024-10-17,6,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cd458b,P002,ResourceFlow,Resource and Capacity Management,2024-09-18,8,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cd458b,P003,WorkSync,Collaborative Work Management,2024-07-13,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c16b88,P001,PlanCore,Strategic Portfolio Planning,2024-07-29,14,1830.8,Active,Synthetic entitlement,True
+A-c16b88,P002,ResourceFlow,Resource and Capacity Management,2024-06-26,18,1601.95,Active,Observed usage plus synthetic entitlement,True
+A-c16b88,P003,WorkSync,Collaborative Work Management,2024-08-17,23,1144.25,Active,Observed usage plus synthetic entitlement,True
+A-59f724,P001,PlanCore,Strategic Portfolio Planning,2024-01-10,11,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-59f724,P002,ResourceFlow,Resource and Capacity Management,2024-03-28,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-59f724,P003,WorkSync,Collaborative Work Management,2024-06-24,18,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-87aa7b,P001,PlanCore,Strategic Portfolio Planning,2024-08-27,31,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-87aa7b,P002,ResourceFlow,Resource and Capacity Management,2024-08-18,41,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-87aa7b,P003,WorkSync,Collaborative Work Management,2024-05-16,51,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-1e6fc3,P001,PlanCore,Strategic Portfolio Planning,2024-03-08,1,79.6,Active,Observed usage plus synthetic entitlement,True
+A-1e6fc3,P002,ResourceFlow,Resource and Capacity Management,2024-07-18,1,69.65,Active,Observed usage plus synthetic entitlement,True
+A-1e6fc3,P003,WorkSync,Collaborative Work Management,2024-02-05,1,49.75,Active,Observed usage plus synthetic entitlement,True
+A-39ddf4,P001,PlanCore,Strategic Portfolio Planning,2024-12-16,24,3184.0,Active,Synthetic entitlement,True
+A-39ddf4,P002,ResourceFlow,Resource and Capacity Management,2024-12-05,32,2786.0,Active,Synthetic entitlement,True
+A-39ddf4,P003,WorkSync,Collaborative Work Management,2024-12-30,40,1990.0,Active,Synthetic entitlement,True
+A-34ea2f,P001,PlanCore,Strategic Portfolio Planning,2024-08-15,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-34ea2f,P002,ResourceFlow,Resource and Capacity Management,2024-10-23,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-34ea2f,P003,WorkSync,Collaborative Work Management,2024-08-15,16,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-716841,P001,PlanCore,Strategic Portfolio Planning,2024-10-07,27,3582.0,Active,Observed usage plus synthetic entitlement,True
+A-716841,P002,ResourceFlow,Resource and Capacity Management,2024-06-28,36,3134.25,Active,Observed usage plus synthetic entitlement,True
+A-716841,P003,WorkSync,Collaborative Work Management,2024-06-06,45,2238.75,Active,Observed usage plus synthetic entitlement,True
+A-558c72,P001,PlanCore,Strategic Portfolio Planning,2023-11-29,9,294.0,Active,Observed usage plus synthetic entitlement,True
+A-558c72,P002,ResourceFlow,Resource and Capacity Management,2023-06-10,12,257.25,Active,Observed usage plus synthetic entitlement,True
+A-558c72,P003,WorkSync,Collaborative Work Management,2023-06-25,15,183.75,Active,Observed usage plus synthetic entitlement,True
+A-b11cd0,P001,PlanCore,Strategic Portfolio Planning,2023-04-28,16,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b11cd0,P002,ResourceFlow,Resource and Capacity Management,2023-03-09,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b11cd0,P003,WorkSync,Collaborative Work Management,2023-02-08,26,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-cc1d8d,P001,PlanCore,Strategic Portfolio Planning,2024-12-16,4,477.6,Active,Synthetic entitlement,True
+A-cc1d8d,P002,ResourceFlow,Resource and Capacity Management,2024-12-26,5,417.9,Active,Synthetic entitlement,True
+A-cc1d8d,P003,WorkSync,Collaborative Work Management,2024-12-28,6,298.5,Active,Synthetic entitlement,True
+A-7f4db3,P001,PlanCore,Strategic Portfolio Planning,2023-10-16,14,1910.4,Active,Observed usage plus synthetic entitlement,True
+A-7f4db3,P002,ResourceFlow,Resource and Capacity Management,2023-03-16,19,1671.6,Active,Observed usage plus synthetic entitlement,True
+A-7f4db3,P003,WorkSync,Collaborative Work Management,2023-03-05,24,1194.0,Active,Observed usage plus synthetic entitlement,True
+A-db5e9e,P001,PlanCore,Strategic Portfolio Planning,2024-11-21,10,1353.2,Active,Observed usage plus synthetic entitlement,True
+A-db5e9e,P002,ResourceFlow,Resource and Capacity Management,2024-12-04,14,1184.05,Active,Observed usage plus synthetic entitlement,True
+A-db5e9e,P003,WorkSync,Collaborative Work Management,2024-11-30,17,845.75,Active,Synthetic entitlement,True
+A-cc102e,P001,PlanCore,Strategic Portfolio Planning,2024-11-28,8,131.73,Active,Observed usage plus synthetic entitlement,True
+A-cc102e,P002,ResourceFlow,Resource and Capacity Management,2024-12-06,10,115.27,Active,Observed usage plus synthetic entitlement,True
+A-82d8a6,P001,PlanCore,Strategic Portfolio Planning,2024-11-28,3,150.77,Active,Observed usage plus synthetic entitlement,True
+A-82d8a6,P003,WorkSync,Collaborative Work Management,2024-12-27,5,94.23,Active,Synthetic entitlement,True
+A-dec005,P001,PlanCore,Strategic Portfolio Planning,2024-04-03,32,4298.4,Active,Observed usage plus synthetic entitlement,True
+A-dec005,P002,ResourceFlow,Resource and Capacity Management,2024-01-02,43,3761.1,Active,Observed usage plus synthetic entitlement,True
+A-dec005,P003,WorkSync,Collaborative Work Management,2023-11-25,54,2686.5,Active,Observed usage plus synthetic entitlement,True
+A-5790f4,P003,WorkSync,Collaborative Work Management,2024-12-25,33,0.0,Trial,Synthetic entitlement,True
+A-7c83a1,P001,PlanCore,Strategic Portfolio Planning,2024-09-29,14,470.4,Active,Observed usage plus synthetic entitlement,True
+A-7c83a1,P002,ResourceFlow,Resource and Capacity Management,2024-07-09,19,411.6,Active,Observed usage plus synthetic entitlement,True
+A-7c83a1,P003,WorkSync,Collaborative Work Management,2024-09-01,24,294.0,Active,Observed usage plus synthetic entitlement,True
+A-297a2d,P001,PlanCore,Strategic Portfolio Planning,2023-07-02,16,2149.2,Active,Observed usage plus synthetic entitlement,True
+A-297a2d,P002,ResourceFlow,Resource and Capacity Management,2024-01-17,22,1880.55,Active,Observed usage plus synthetic entitlement,True
+A-297a2d,P003,WorkSync,Collaborative Work Management,2023-11-29,27,1343.25,Active,Observed usage plus synthetic entitlement,True
+A-4c56c9,P001,PlanCore,Strategic Portfolio Planning,2024-07-01,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-4c56c9,P002,ResourceFlow,Resource and Capacity Management,2024-07-25,14,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-cbbe12,P001,PlanCore,Strategic Portfolio Planning,2024-01-16,24,3184.0,Active,Observed usage plus synthetic entitlement,True
+A-cbbe12,P002,ResourceFlow,Resource and Capacity Management,2023-07-16,32,2786.0,Active,Observed usage plus synthetic entitlement,True
+A-cbbe12,P003,WorkSync,Collaborative Work Management,2023-08-27,40,1990.0,Active,Observed usage plus synthetic entitlement,True
+A-4a267b,P001,PlanCore,Strategic Portfolio Planning,2024-07-08,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4a267b,P002,ResourceFlow,Resource and Capacity Management,2024-09-11,20,0.0,Active,Observed usage plus synthetic entitlement,True
+A-4a267b,P003,WorkSync,Collaborative Work Management,2024-09-06,25,0.0,Active,Observed usage plus synthetic entitlement,True
+A-bcbe98,P001,PlanCore,Strategic Portfolio Planning,2024-09-27,28,349.6,Active,Observed usage plus synthetic entitlement,True
+A-bcbe98,P002,ResourceFlow,Resource and Capacity Management,2024-07-29,37,305.9,Active,Observed usage plus synthetic entitlement,True
+A-bcbe98,P003,WorkSync,Collaborative Work Management,2024-08-15,46,218.5,Active,Observed usage plus synthetic entitlement,True
+A-427b69,P001,PlanCore,Strategic Portfolio Planning,2024-11-15,10,129.2,Active,Observed usage plus synthetic entitlement,True
+A-427b69,P002,ResourceFlow,Resource and Capacity Management,2024-10-28,14,113.05,Active,Observed usage plus synthetic entitlement,True
+A-427b69,P003,WorkSync,Collaborative Work Management,2024-10-06,17,80.75,Active,Observed usage plus synthetic entitlement,True
+A-0be015,P001,PlanCore,Strategic Portfolio Planning,2024-10-20,11,0.0,Active,Observed usage plus synthetic entitlement,True
+A-054577,P001,PlanCore,Strategic Portfolio Planning,2024-05-07,5,156.8,Active,Observed usage plus synthetic entitlement,True
+A-054577,P002,ResourceFlow,Resource and Capacity Management,2024-04-29,6,137.2,Active,Observed usage plus synthetic entitlement,True
+A-054577,P003,WorkSync,Collaborative Work Management,2024-10-03,8,98.0,Active,Observed usage plus synthetic entitlement,True
+A-bc87bc,P001,PlanCore,Strategic Portfolio Planning,2024-11-24,5,93.54,Active,Observed usage plus synthetic entitlement,True
+A-bc87bc,P003,WorkSync,Collaborative Work Management,2024-10-20,8,58.46,Active,Observed usage plus synthetic entitlement,True
+A-0f7d77,P002,ResourceFlow,Resource and Capacity Management,2024-11-29,6,133.0,Active,Observed usage plus synthetic entitlement,True
+A-e7beab,P001,PlanCore,Strategic Portfolio Planning,2023-11-14,3,98.0,Active,Observed usage plus synthetic entitlement,True
+A-e7beab,P002,ResourceFlow,Resource and Capacity Management,2023-12-21,4,85.75,Active,Observed usage plus synthetic entitlement,True
+A-e7beab,P003,WorkSync,Collaborative Work Management,2024-09-21,5,61.25,Active,Observed usage plus synthetic entitlement,True
+A-a09355,P001,PlanCore,Strategic Portfolio Planning,2024-12-26,8,274.4,Active,Observed usage plus synthetic entitlement,True
+A-a09355,P002,ResourceFlow,Resource and Capacity Management,2024-11-19,11,240.1,Active,Observed usage plus synthetic entitlement,True
+A-a09355,P003,WorkSync,Collaborative Work Management,2024-09-13,14,171.5,Active,Observed usage plus synthetic entitlement,True
+A-31ab9a,P001,PlanCore,Strategic Portfolio Planning,2024-07-27,8,1114.4,Active,Observed usage plus synthetic entitlement,True
+A-31ab9a,P002,ResourceFlow,Resource and Capacity Management,2024-08-28,11,975.1,Active,Observed usage plus synthetic entitlement,True
+A-31ab9a,P003,WorkSync,Collaborative Work Management,2024-05-06,14,696.5,Active,Observed usage plus synthetic entitlement,True
+A-0158bb,P001,PlanCore,Strategic Portfolio Planning,2024-09-02,27,882.0,Active,Observed usage plus synthetic entitlement,True
+A-0158bb,P002,ResourceFlow,Resource and Capacity Management,2024-08-11,36,771.75,Active,Observed usage plus synthetic entitlement,True
+A-0158bb,P003,WorkSync,Collaborative Work Management,2024-09-30,45,551.25,Active,Observed usage plus synthetic entitlement,True
+A-f19b24,P002,ResourceFlow,Resource and Capacity Management,2024-09-25,23,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-f19b24,P003,WorkSync,Collaborative Work Management,2024-08-18,29,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-798a3f,P001,PlanCore,Strategic Portfolio Planning,2024-01-15,8,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-798a3f,P002,ResourceFlow,Resource and Capacity Management,2024-03-02,10,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-798a3f,P003,WorkSync,Collaborative Work Management,2024-02-20,13,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-42b791,P001,PlanCore,Strategic Portfolio Planning,2024-09-29,12,152.0,Active,Observed usage plus synthetic entitlement,True
+A-42b791,P002,ResourceFlow,Resource and Capacity Management,2024-07-25,16,133.0,Active,Observed usage plus synthetic entitlement,True
+A-42b791,P003,WorkSync,Collaborative Work Management,2024-10-23,20,95.0,Active,Observed usage plus synthetic entitlement,True
+A-068fc6,P001,PlanCore,Strategic Portfolio Planning,2023-11-18,21,2786.0,Active,Observed usage plus synthetic entitlement,True
+A-068fc6,P002,ResourceFlow,Resource and Capacity Management,2023-10-05,28,2437.75,Active,Observed usage plus synthetic entitlement,True
+A-068fc6,P003,WorkSync,Collaborative Work Management,2024-07-04,35,1741.25,Active,Observed usage plus synthetic entitlement,True
+A-6f50ae,P001,PlanCore,Strategic Portfolio Planning,2023-11-15,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-6f50ae,P002,ResourceFlow,Resource and Capacity Management,2024-02-10,15,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-6f50ae,P003,WorkSync,Collaborative Work Management,2024-04-06,19,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-a2485e,P001,PlanCore,Strategic Portfolio Planning,2024-08-23,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-a2485e,P002,ResourceFlow,Resource and Capacity Management,2024-09-12,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-a2485e,P003,WorkSync,Collaborative Work Management,2024-11-13,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-bb1eaa,P001,PlanCore,Strategic Portfolio Planning,2024-10-13,15,753.85,Active,Observed usage plus synthetic entitlement,True
+A-bb1eaa,P003,WorkSync,Collaborative Work Management,2024-09-10,25,471.15,Active,Observed usage plus synthetic entitlement,True
+A-cc98bc,P001,PlanCore,Strategic Portfolio Planning,2023-06-06,19,0.0,Active,Observed usage plus synthetic entitlement,True
+A-cc98bc,P002,ResourceFlow,Resource and Capacity Management,2023-08-28,26,0.0,Active,Observed usage plus synthetic entitlement,True
+A-cc98bc,P003,WorkSync,Collaborative Work Management,2023-07-11,32,0.0,Active,Observed usage plus synthetic entitlement,True
+A-d77f4c,P001,PlanCore,Strategic Portfolio Planning,2024-07-26,2,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d77f4c,P002,ResourceFlow,Resource and Capacity Management,2024-02-11,3,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-d77f4c,P003,WorkSync,Collaborative Work Management,2024-02-20,4,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ccabf0,P001,PlanCore,Strategic Portfolio Planning,2024-08-08,15,0.0,Active,Observed usage plus synthetic entitlement,True
+A-ccabf0,P002,ResourceFlow,Resource and Capacity Management,2023-11-11,20,0.0,Active,Observed usage plus synthetic entitlement,True
+A-ccabf0,P003,WorkSync,Collaborative Work Management,2024-02-13,25,0.0,Active,Observed usage plus synthetic entitlement,True
+A-700ade,P002,ResourceFlow,Resource and Capacity Management,2024-11-01,40,0.0,Trial,Synthetic entitlement,True
+A-4a4c2d,P001,PlanCore,Strategic Portfolio Planning,2023-09-29,32,1058.4,Active,Observed usage plus synthetic entitlement,True
+A-4a4c2d,P002,ResourceFlow,Resource and Capacity Management,2023-07-22,43,926.1,Active,Observed usage plus synthetic entitlement,True
+A-4a4c2d,P003,WorkSync,Collaborative Work Management,2023-07-04,54,661.5,Active,Observed usage plus synthetic entitlement,True
+A-b7ef83,P001,PlanCore,Strategic Portfolio Planning,2024-09-26,7,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b7ef83,P002,ResourceFlow,Resource and Capacity Management,2024-10-11,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b7ef83,P003,WorkSync,Collaborative Work Management,2024-07-11,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e08cd3,P001,PlanCore,Strategic Portfolio Planning,2024-12-07,40,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e08cd3,P002,ResourceFlow,Resource and Capacity Management,2024-10-02,54,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-e08cd3,P003,WorkSync,Collaborative Work Management,2024-09-21,67,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-19b2c8,P001,PlanCore,Strategic Portfolio Planning,2023-08-16,12,1592.0,Active,Observed usage plus synthetic entitlement,True
+A-19b2c8,P002,ResourceFlow,Resource and Capacity Management,2023-09-20,16,1393.0,Active,Observed usage plus synthetic entitlement,True
+A-19b2c8,P003,WorkSync,Collaborative Work Management,2024-01-09,20,995.0,Active,Observed usage plus synthetic entitlement,True
+A-970c97,P001,PlanCore,Strategic Portfolio Planning,2024-08-31,11,496.53,Active,Observed usage plus synthetic entitlement,True
+A-970c97,P002,ResourceFlow,Resource and Capacity Management,2024-04-20,15,434.47,Active,Observed usage plus synthetic entitlement,True
+A-6dee43,P001,PlanCore,Strategic Portfolio Planning,2023-09-09,10,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-6dee43,P002,ResourceFlow,Resource and Capacity Management,2024-07-02,14,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-6dee43,P003,WorkSync,Collaborative Work Management,2024-03-27,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-5ed98d,P001,PlanCore,Strategic Portfolio Planning,2024-09-30,23,0.0,Active,Observed usage plus synthetic entitlement,True
+A-c58f49,P001,PlanCore,Strategic Portfolio Planning,2024-09-27,42,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-c58f49,P002,ResourceFlow,Resource and Capacity Management,2024-10-10,56,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-9c18c4,P001,PlanCore,Strategic Portfolio Planning,2023-09-08,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9c18c4,P002,ResourceFlow,Resource and Capacity Management,2024-03-11,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-9c18c4,P003,WorkSync,Collaborative Work Management,2023-12-12,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-cc8c8f,P001,PlanCore,Strategic Portfolio Planning,2024-07-16,29,0.0,Active,Observed usage plus synthetic entitlement,True
+A-cc8c8f,P002,ResourceFlow,Resource and Capacity Management,2024-06-16,38,0.0,Active,Observed usage plus synthetic entitlement,True
+A-5f7781,P001,PlanCore,Strategic Portfolio Planning,2024-10-30,13,431.2,Active,Observed usage plus synthetic entitlement,True
+A-5f7781,P002,ResourceFlow,Resource and Capacity Management,2024-11-06,18,377.3,Active,Observed usage plus synthetic entitlement,True
+A-5f7781,P003,WorkSync,Collaborative Work Management,2024-08-20,22,269.5,Active,Observed usage plus synthetic entitlement,True
+A-e1b9cd,P001,PlanCore,Strategic Portfolio Planning,2024-01-04,24,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e1b9cd,P002,ResourceFlow,Resource and Capacity Management,2023-08-20,32,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-e1b9cd,P003,WorkSync,Collaborative Work Management,2023-07-18,40,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-ac85cd,P001,PlanCore,Strategic Portfolio Planning,2024-08-12,51,1666.0,Active,Observed usage plus synthetic entitlement,True
+A-ac85cd,P002,ResourceFlow,Resource and Capacity Management,2024-09-28,68,1457.75,Active,Observed usage plus synthetic entitlement,True
+A-ac85cd,P003,WorkSync,Collaborative Work Management,2024-10-01,85,1041.25,Active,Observed usage plus synthetic entitlement,True
+A-d792a6,P001,PlanCore,Strategic Portfolio Planning,2023-01-23,39,5174.0,Active,Observed usage plus synthetic entitlement,True
+A-d792a6,P002,ResourceFlow,Resource and Capacity Management,2023-03-22,52,4527.25,Active,Observed usage plus synthetic entitlement,True
+A-d792a6,P003,WorkSync,Collaborative Work Management,2023-05-26,65,3233.75,Active,Observed usage plus synthetic entitlement,True
+A-ac9111,P001,PlanCore,Strategic Portfolio Planning,2023-08-23,13,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ac9111,P002,ResourceFlow,Resource and Capacity Management,2023-11-06,17,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-ac9111,P003,WorkSync,Collaborative Work Management,2023-09-25,21,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-18793f,P003,WorkSync,Collaborative Work Management,2024-12-28,148,0.0,Trial,Synthetic entitlement,True
+A-9f0b68,P002,ResourceFlow,Resource and Capacity Management,2024-05-24,14,0.0,Active,Observed usage plus synthetic entitlement,True
+A-9f0b68,P003,WorkSync,Collaborative Work Management,2024-07-09,18,0.0,Active,Observed usage plus synthetic entitlement,True
+A-d3c88e,P001,PlanCore,Strategic Portfolio Planning,2024-10-20,10,1273.6,Active,Synthetic entitlement,True
+A-d3c88e,P002,ResourceFlow,Resource and Capacity Management,2024-12-27,13,1114.4,Active,Synthetic entitlement,True
+A-d3c88e,P003,WorkSync,Collaborative Work Management,2024-10-18,16,796.0,Active,Observed usage plus synthetic entitlement,True
+A-ccb686,P001,PlanCore,Strategic Portfolio Planning,2024-02-19,7,83.6,Active,Observed usage plus synthetic entitlement,True
+A-ccb686,P002,ResourceFlow,Resource and Capacity Management,2024-05-16,9,73.15,Active,Observed usage plus synthetic entitlement,True
+A-ccb686,P003,WorkSync,Collaborative Work Management,2024-05-30,11,52.25,Active,Observed usage plus synthetic entitlement,True
+A-118f1c,P001,PlanCore,Strategic Portfolio Planning,2024-11-04,19,2547.2,Active,Synthetic entitlement,True
+A-118f1c,P002,ResourceFlow,Resource and Capacity Management,2024-12-31,26,2228.8,Active,Synthetic entitlement,True
+A-118f1c,P003,WorkSync,Collaborative Work Management,2024-11-28,32,1592.0,Active,Synthetic entitlement,True
+A-0e966d,P001,PlanCore,Strategic Portfolio Planning,2024-09-16,7,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0e966d,P002,ResourceFlow,Resource and Capacity Management,2024-09-16,9,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-0e966d,P003,WorkSync,Collaborative Work Management,2024-08-14,11,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-b9f5b1,P001,PlanCore,Strategic Portfolio Planning,2023-12-02,9,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b9f5b1,P002,ResourceFlow,Resource and Capacity Management,2024-10-03,12,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-b9f5b1,P003,WorkSync,Collaborative Work Management,2023-10-13,15,0.0,Trial,Observed usage plus synthetic entitlement,True
+A-8ae3fc,P001,PlanCore,Strategic Portfolio Planning,2024-07-14,12,152.0,Active,Observed usage plus synthetic entitlement,True
+A-8ae3fc,P002,ResourceFlow,Resource and Capacity Management,2024-08-06,16,133.0,Active,Observed usage plus synthetic entitlement,True
+A-8ae3fc,P003,WorkSync,Collaborative Work Management,2024-09-04,20,95.0,Active,Observed usage plus synthetic entitlement,True
+A-55f257,P001,PlanCore,Strategic Portfolio Planning,2024-02-25,13,1671.6,Active,Observed usage plus synthetic entitlement,True
+A-55f257,P002,ResourceFlow,Resource and Capacity Management,2024-03-23,17,1462.65,Active,Observed usage plus synthetic entitlement,True
+A-55f257,P003,WorkSync,Collaborative Work Management,2024-01-22,21,1044.75,Active,Observed usage plus synthetic entitlement,True
+A-d26ab4,P001,PlanCore,Strategic Portfolio Planning,2024-11-07,20,0.0,Churned,Observed usage plus synthetic entitlement,True
+A-d26ab4,P002,ResourceFlow,Resource and Capacity Management,2024-11-18,26,0.0,Churned,Synthetic entitlement,True
+A-d26ab4,P003,WorkSync,Collaborative Work Management,2024-12-30,33,0.0,Churned,Synthetic entitlement,True
+A-712533,P001,PlanCore,Strategic Portfolio Planning,2024-01-06,11,352.8,Active,Observed usage plus synthetic entitlement,True
+A-712533,P002,ResourceFlow,Resource and Capacity Management,2023-08-03,14,308.7,Active,Observed usage plus synthetic entitlement,True
+A-712533,P003,WorkSync,Collaborative Work Management,2023-09-22,18,220.5,Active,Observed usage plus synthetic entitlement,True
+A-781cc0,P001,PlanCore,Strategic Portfolio Planning,2024-10-29,7,91.2,Active,Observed usage plus synthetic entitlement,True
+A-781cc0,P002,ResourceFlow,Resource and Capacity Management,2024-09-04,10,79.8,Active,Observed usage plus synthetic entitlement,True
+A-781cc0,P003,WorkSync,Collaborative Work Management,2024-10-31,12,57.0,Active,Observed usage plus synthetic entitlement,True

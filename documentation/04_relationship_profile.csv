@@ -1,0 +1,5 @@
+child_table,child_column,parent_table,parent_column,orphan_row_count,orphan_key_count,relationship_status
+subscriptions,account_id,accounts,account_id,0,0,PASS
+feature_usage,subscription_id,subscriptions,subscription_id,0,0,PASS
+support_tickets,account_id,accounts,account_id,0,0,PASS
+churn_events,account_id,accounts,account_id,0,0,PASS

@@ -1,0 +1,6 @@
+table_name,row_count,column_count,full_duplicate_rows,missing_cells,missing_cell_percentage
+accounts,500,10,0,0,0.0
+subscriptions,5000,14,0,4514,6.45
+feature_usage,25000,8,0,0,0.0
+support_tickets,2000,9,0,825,4.58
+churn_events,600,9,0,148,2.74

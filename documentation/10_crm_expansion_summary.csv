@@ -1,0 +1,4 @@
+target_product_id,target_product_name,candidate_accounts,high_priority_candidates,average_expansion_score,crm_opportunities,total_pipeline_value,weighted_pipeline_value
+P001,PlanCore,25,0,41.81,4,42339.0,12701.7
+P002,ResourceFlow,34,3,47.18,8,63354.0,17202.6
+P003,WorkSync,28,5,60.83,15,87630.0,28477.8

@@ -1,0 +1,41 @@
+source_feature_name,feature_id,product_id,feature_display_name,feature_category,product_name,product_category
+feature_1,F001,P001,Portfolio Dashboard,Portfolio Visibility,PlanCore,Strategic Portfolio Planning
+feature_2,F002,P001,Strategic Objectives,Strategy Alignment,PlanCore,Strategic Portfolio Planning
+feature_3,F003,P001,Initiative Scoring,Prioritisation,PlanCore,Strategic Portfolio Planning
+feature_4,F004,P001,Scenario Planning,Planning,PlanCore,Strategic Portfolio Planning
+feature_5,F005,P001,Roadmap Builder,Roadmapping,PlanCore,Strategic Portfolio Planning
+feature_6,F006,P001,Investment Prioritisation,Prioritisation,PlanCore,Strategic Portfolio Planning
+feature_7,F007,P001,Dependency Mapping,Governance,PlanCore,Strategic Portfolio Planning
+feature_8,F008,P001,Benefit Tracking,Value Management,PlanCore,Strategic Portfolio Planning
+feature_9,F009,P001,Risk Register,Risk Management,PlanCore,Strategic Portfolio Planning
+feature_10,F010,P001,Portfolio Forecasting,Forecasting,PlanCore,Strategic Portfolio Planning
+feature_11,F011,P001,KPI Alignment,Performance Management,PlanCore,Strategic Portfolio Planning
+feature_12,F012,P001,Demand Intake,Demand Management,PlanCore,Strategic Portfolio Planning
+feature_13,F013,P001,Stage Gate Review,Governance,PlanCore,Strategic Portfolio Planning
+feature_14,F014,P001,Executive Reporting,Reporting,PlanCore,Strategic Portfolio Planning
+feature_15,F015,P002,Capacity Planning,Capacity Management,ResourceFlow,Resource and Capacity Management
+feature_16,F016,P002,Resource Allocation,Resource Management,ResourceFlow,Resource and Capacity Management
+feature_17,F017,P002,Skills Matrix,Skills Management,ResourceFlow,Resource and Capacity Management
+feature_18,F018,P002,Utilisation Forecast,Forecasting,ResourceFlow,Resource and Capacity Management
+feature_19,F019,P002,Timesheet Tracking,Time Management,ResourceFlow,Resource and Capacity Management
+feature_20,F020,P002,Availability Calendar,Capacity Management,ResourceFlow,Resource and Capacity Management
+feature_21,F021,P002,Role Demand Planning,Demand Management,ResourceFlow,Resource and Capacity Management
+feature_22,F022,P002,Contractor Management,Workforce Management,ResourceFlow,Resource and Capacity Management
+feature_23,F023,P002,Cost Rate Management,Financial Management,ResourceFlow,Resource and Capacity Management
+feature_24,F024,P002,Team Load Balancing,Resource Management,ResourceFlow,Resource and Capacity Management
+feature_25,F025,P002,Resource Requests,Resource Management,ResourceFlow,Resource and Capacity Management
+feature_26,F026,P002,Capacity Heatmap,Capacity Management,ResourceFlow,Resource and Capacity Management
+feature_27,F027,P002,Workforce Scenarios,Planning,ResourceFlow,Resource and Capacity Management
+feature_28,F028,P003,Project Workspace,Work Management,WorkSync,Collaborative Work Management
+feature_29,F029,P003,Task Board,Task Management,WorkSync,Collaborative Work Management
+feature_30,F030,P003,Sprint Planning,Agile Delivery,WorkSync,Collaborative Work Management
+feature_31,F031,P003,Kanban Board,Agile Delivery,WorkSync,Collaborative Work Management
+feature_32,F032,P003,Team Collaboration,Collaboration,WorkSync,Collaborative Work Management
+feature_33,F033,P003,File Sharing,Collaboration,WorkSync,Collaborative Work Management
+feature_34,F034,P003,Notifications,Engagement,WorkSync,Collaborative Work Management
+feature_35,F035,P003,Workflow Automation,Automation,WorkSync,Collaborative Work Management
+feature_36,F036,P003,Status Reporting,Reporting,WorkSync,Collaborative Work Management
+feature_37,F037,P003,Milestone Tracking,Project Tracking,WorkSync,Collaborative Work Management
+feature_38,F038,P003,Calendar Sync,Integration,WorkSync,Collaborative Work Management
+feature_39,F039,P003,Comments and Mentions,Collaboration,WorkSync,Collaborative Work Management
+feature_40,F040,P003,Mobile Updates,Mobile Experience,WorkSync,Collaborative Work Management

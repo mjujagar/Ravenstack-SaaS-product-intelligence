@@ -1,0 +1,6 @@
+rule_id,rule_name,severity,source_table,exception_count
+DQ-002,Usage date must not precede subscription start,Critical,feature_usage,19142
+DQ-004,Account churn flag must agree with churn-event history,High,accounts,312
+DQ-003,Usage date must not exceed subscription end,High,feature_usage,290
+DQ-001,Usage ID must be unique,High,feature_usage,42
+DQ-005,Upgrade and downgrade flags require clarification,Medium,subscriptions,23

@@ -1,0 +1,7 @@
+pipeline_id,pipeline_name,source_system,product_name,total_runs,successful_runs,warning_runs,failed_runs,sla_met_runs,reconciliation_passes,average_duration_minutes,average_freshness_lag_hours,average_data_quality_pass_rate,total_records_rejected,pipeline_success_rate,sla_compliance_rate,reconciliation_pass_rate,open_incidents
+PL-001,PlanCore Product Usage,PlanCore Product Database,PlanCore,60,54,3,3,56,54,20.12,1.57,96.33,1998,90.0,93.33,90.0,0
+PL-002,ResourceFlow Product Usage,ResourceFlow Product Database,ResourceFlow,60,55,3,2,56,55,20.6,1.13,97.27,1870,91.67,93.33,91.67,0
+PL-003,WorkSync Product Usage,WorkSync Product Database,WorkSync,60,42,11,7,50,43,22.64,1.93,92.03,4317,70.0,83.33,71.67,1
+PL-004,CRM Accounts,Salesforce-Style CRM,All Products,60,47,11,2,50,51,15.12,1.51,97.55,495,78.33,83.33,85.0,0
+PL-005,Subscription Billing,Billing Platform,All Products,60,54,5,1,55,54,31.43,0.83,98.39,4119,90.0,91.67,90.0,0
+PL-006,Support Tickets,Customer Support Platform,All Products,60,45,9,6,50,48,17.58,2.18,93.26,3336,75.0,83.33,80.0,1

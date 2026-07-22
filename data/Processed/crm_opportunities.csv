@@ -1,0 +1,28 @@
+opportunity_id,account_id,account_name,target_product_id,target_product_name,opportunity_type,opportunity_stage,stage_probability_percentage,opportunity_value,weighted_pipeline_value,created_date,expected_close_date,sales_owner,opportunity_source,expansion_score,priority_band,synthetic_enrichment_flag
+OPP-0001,A-0532a9,Company_170,P003,WorkSync,Cross-Sell,Needs Analysis,50,6498.0,3249.0,2024-12-01,2025-03-01,Aarav Sharma,Product Usage Signal,78.44,High,True
+OPP-0002,A-0be015,Company_454,P002,ResourceFlow,Cross-Sell,Prospecting,10,9747.0,974.7,2024-11-01,2025-04-30,Priya Nair,Product Usage Signal,64.61,Medium,True
+OPP-0003,A-0f7d77,Company_457,P001,PlanCore,Cross-Sell,Qualification,30,1881.0,564.3,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,67.84,Medium,True
+OPP-0004,A-104f1a,Company_89,P003,WorkSync,Cross-Sell,Qualification,30,8208.0,2462.4,2024-11-16,2025-03-31,Rohan Mehta,Product Usage Signal,69.59,Medium,True
+OPP-0005,A-1619f8,Company_183,P001,PlanCore,Cross-Sell,Qualification,30,18183.0,5454.9,2024-11-16,2025-03-31,Rohan Mehta,Product Usage Signal,65.06,Medium,True
+OPP-0006,A-1b707d,Company_56,P003,WorkSync,Cross-Sell,Needs Analysis,50,1200.0,600.0,2024-12-01,2025-03-01,Vikram Singh,Product Usage Signal,79.66,High,True
+OPP-0007,A-1b7577,Company_39,P003,WorkSync,Cross-Sell,Prospecting,10,1368.0,136.8,2024-11-01,2025-04-30,Aarav Sharma,Product Usage Signal,60.06,Medium,True
+OPP-0008,A-2789e3,Company_268,P003,WorkSync,Cross-Sell,Needs Analysis,50,3366.0,1683.0,2024-12-01,2025-03-01,Priya Nair,Product Usage Signal,76.16,High,True
+OPP-0009,A-443f6f,Company_304,P003,WorkSync,Cross-Sell,Qualification,30,6840.0,2052.0,2024-11-16,2025-03-31,Ananya Iyer,Product Usage Signal,66.72,Medium,True
+OPP-0010,A-53f4e3,Company_194,P003,WorkSync,Cross-Sell,Qualification,30,3978.0,1193.4,2024-11-16,2025-03-31,Aarav Sharma,Product Usage Signal,72.12,Medium,True
+OPP-0011,A-5b051a,Company_181,P002,ResourceFlow,Cross-Sell,Qualification,30,10098.0,3029.4,2024-11-16,2025-03-31,Rohan Mehta,Product Usage Signal,70.91,Medium,True
+OPP-0012,A-5c9849,Company_362,P002,ResourceFlow,Cross-Sell,Prospecting,10,10260.0,1026.0,2024-11-01,2025-04-30,Vikram Singh,Product Usage Signal,60.77,Medium,True
+OPP-0013,A-5ed98d,Company_479,P003,WorkSync,Cross-Sell,Qualification,30,8640.0,2592.0,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,68.35,Medium,True
+OPP-0014,A-6965e1,Company_379,P003,WorkSync,Cross-Sell,Qualification,30,4680.0,1404.0,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,70.09,Medium,True
+OPP-0015,A-702032,Company_186,P003,WorkSync,Cross-Sell,Qualification,30,9576.0,2872.8,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,68.33,Medium,True
+OPP-0016,A-86cdb4,Company_250,P002,ResourceFlow,Cross-Sell,Qualification,30,1200.0,360.0,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,67.05,Medium,True
+OPP-0017,A-96215d,Company_318,P002,ResourceFlow,Cross-Sell,Needs Analysis,50,4590.0,2295.0,2024-12-01,2025-03-01,Rohan Mehta,Product Usage Signal,83.85,High,True
+OPP-0018,A-970c97,Company_477,P003,WorkSync,Cross-Sell,Needs Analysis,50,4284.0,2142.0,2024-12-01,2025-03-01,Aarav Sharma,Product Usage Signal,80.43,High,True
+OPP-0019,A-9f0b68,Company_489,P001,PlanCore,Cross-Sell,Qualification,30,6600.0,1980.0,2024-11-16,2025-03-31,Vikram Singh,Product Usage Signal,69.94,Medium,True
+OPP-0020,A-ae052e,Company_132,P002,ResourceFlow,Cross-Sell,Qualification,30,21060.0,6318.0,2024-11-16,2025-03-31,Rohan Mehta,Product Usage Signal,65.36,Medium,True
+OPP-0021,A-bbc346,Company_138,P003,WorkSync,Cross-Sell,Prospecting,10,5814.0,581.4,2024-11-01,2025-04-30,Rohan Mehta,Product Usage Signal,61.08,Medium,True
+OPP-0022,A-bc87bc,Company_456,P002,ResourceFlow,Cross-Sell,Needs Analysis,50,1539.0,769.5,2024-12-01,2025-03-01,Ananya Iyer,Product Usage Signal,79.71,High,True
+OPP-0023,A-cc102e,Company_443,P003,WorkSync,Cross-Sell,Needs Analysis,50,3978.0,1989.0,2024-12-01,2025-03-01,Aarav Sharma,Product Usage Signal,77.28,High,True
+OPP-0024,A-ced9aa,Company_310,P003,WorkSync,Cross-Sell,Prospecting,10,1200.0,120.0,2024-11-01,2025-04-30,Vikram Singh,Product Usage Signal,61.67,Medium,True
+OPP-0025,A-d49cc5,Company_275,P003,WorkSync,Cross-Sell,Qualification,30,18000.0,5400.0,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,71.0,Medium,True
+OPP-0026,A-eb1312,Company_322,P001,PlanCore,Cross-Sell,Qualification,30,15675.0,4702.5,2024-11-16,2025-03-31,Priya Nair,Product Usage Signal,69.07,Medium,True
+OPP-0027,A-f45426,Company_172,P002,ResourceFlow,Cross-Sell,Needs Analysis,50,4860.0,2430.0,2024-12-01,2025-03-01,Rohan Mehta,Product Usage Signal,83.67,High,True

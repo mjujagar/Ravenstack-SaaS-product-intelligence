@@ -1,0 +1,23 @@
+root_cause_category,severity,incident_count,open_incident_count,average_resolution_hours
+Performance and SLA,Medium,8,0,9.86
+Data Quality,Critical,6,1,9.76
+Source Availability,Low,6,0,8.49
+Schema and Structure,Medium,6,0,10.0
+Data Quality,Medium,5,0,11.48
+Source Availability,Medium,4,0,9.8
+Schema and Structure,Critical,2,0,9.76
+Source Availability,Critical,2,0,14.05
+Source Connectivity,Critical,2,0,11.4
+Access and Authentication,High,2,0,12.44
+Schema and Structure,High,2,1,15.48
+Source Availability,High,2,0,15.63
+Access and Authentication,Low,2,0,6.53
+Data Quality,Low,2,0,7.56
+Schema and Structure,Low,2,0,4.28
+Source Connectivity,Low,2,0,4.44
+Access and Authentication,Medium,2,0,11.16
+Source Connectivity,Medium,2,0,13.62
+Access and Authentication,Critical,1,0,6.61
+Data Quality,High,1,0,18.62
+Source Connectivity,High,1,0,27.02
+Performance and SLA,Low,1,0,10.33

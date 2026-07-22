@@ -1,0 +1,8 @@
+metric,value
+Source feature usage rows,25000
+Rows affected by duplicate usage IDs,42
+Usage rows before subscription start,19142
+Usage rows after subscription end,290
+Trusted feature usage rows,5554
+Usage rows excluded from trusted layer,19446
+Accounts with churn-status mismatch,312

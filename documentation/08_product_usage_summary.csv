@@ -1,0 +1,4 @@
+product_id,product_name,product_category,trusted_usage_rows,distinct_subscriptions,distinct_accounts,distinct_features,total_usage_count,total_usage_duration_seconds,total_error_count,usage_duration_hours,average_errors_per_usage_row
+P001,PlanCore,Strategic Portfolio Planning,1905,1415,426,14,19109,5792428,1051,1609.01,0.552
+P002,ResourceFlow,Resource and Capacity Management,1805,1360,415,13,18038,5448915,981,1513.59,0.543
+P003,WorkSync,Collaborative Work Management,1844,1370,403,13,18444,5512249,919,1531.18,0.498

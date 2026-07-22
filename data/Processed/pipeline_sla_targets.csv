@@ -1,0 +1,7 @@
+pipeline_id,pipeline_name,source_system,product_id,product_name,sla_minutes,scheduled_hour,baseline_expected_records,assigned_team,criticality,synthetic_enrichment_flag
+PL-001,PlanCore Product Usage,PlanCore Product Database,P001,PlanCore,30,2,1905,Product Data Engineering,Critical,True
+PL-002,ResourceFlow Product Usage,ResourceFlow Product Database,P002,ResourceFlow,30,2,1805,Product Data Engineering,Critical,True
+PL-003,WorkSync Product Usage,WorkSync Product Database,P003,WorkSync,30,2,1844,Product Data Engineering,Critical,True
+PL-004,CRM Accounts,Salesforce-Style CRM,,All Products,20,3,500,CRM Operations,High,True
+PL-005,Subscription Billing,Billing Platform,,All Products,45,4,5000,Revenue Data Operations,Critical,True
+PL-006,Support Tickets,Customer Support Platform,,All Products,25,5,2000,Customer Data Operations,High,True

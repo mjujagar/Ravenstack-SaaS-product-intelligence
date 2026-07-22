@@ -1,0 +1,8 @@
+table_name,date_column,earliest_date,latest_date,missing_date_count,invalid_date_count
+accounts,signup_date,2023-01-02 00:00:00,2024-12-31 00:00:00,0,0
+subscriptions,start_date,2023-01-09 00:00:00,2024-12-31 00:00:00,0,0
+subscriptions,end_date,2023-04-05 00:00:00,2024-12-31 00:00:00,4514,0
+feature_usage,usage_date,2023-01-01 00:00:00,2024-12-31 00:00:00,0,0
+support_tickets,submitted_at,2023-01-02 00:00:00,2024-12-31 00:00:00,0,0
+support_tickets,closed_at,2023-01-03 03:00:00,2024-12-31 19:00:00,0,0
+churn_events,churn_date,2023-01-25 00:00:00,2024-12-31 00:00:00,0,0
